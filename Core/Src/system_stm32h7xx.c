@@ -471,6 +471,16 @@ void SystemCoreClockUpdate (void)
   * @param  None
   * @retval None
   */
+
+static void SystemInit_WaitActvosrdyTimeout(void)
+{
+  volatile uint32_t timeout = 0x100000U;
+
+  while (((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U) && (timeout > 0U))
+  {
+    timeout--;
+  }
+}
 void ExitRun0Mode(void)
 {
 #if defined(USE_PWR_LDO_SUPPLY)
@@ -482,8 +492,7 @@ void ExitRun0Mode(void)
     PWR->CR3 |= PWR_CR3_LDOEN;
   #endif /* SMPS */
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_EXTERNAL_SOURCE_SUPPLY)
   #if defined(SMPS)
     /* Exit Run* mode */
@@ -492,50 +501,42 @@ void ExitRun0Mode(void)
     PWR->CR3 = (PWR->CR3 & ~(PWR_CR3_LDOEN)) | PWR_CR3_BYPASS;
   #endif /* SMPS */
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_DIRECT_SMPS_SUPPLY) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 &= ~(PWR_CR3_LDOEN);
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_1V8_SUPPLIES_LDO) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 |= PWR_CR3_SMPSLEVEL_0 | PWR_CR3_SMPSEN | PWR_CR3_LDOEN;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_2V5_SUPPLIES_LDO) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 |= PWR_CR3_SMPSLEVEL_1 | PWR_CR3_SMPSEN | PWR_CR3_LDOEN;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_1V8_SUPPLIES_EXT_AND_LDO) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 |= PWR_CR3_SMPSLEVEL_0 | PWR_CR3_SMPSEXTHP | PWR_CR3_SMPSEN | PWR_CR3_LDOEN;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_2V5_SUPPLIES_EXT_AND_LDO) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 |= PWR_CR3_SMPSLEVEL_1 | PWR_CR3_SMPSEXTHP | PWR_CR3_SMPSEN | PWR_CR3_LDOEN;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_1V8_SUPPLIES_EXT) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 = (PWR->CR3 & ~(PWR_CR3_LDOEN)) | PWR_CR3_SMPSLEVEL_0 | PWR_CR3_SMPSEXTHP | PWR_CR3_SMPSEN | PWR_CR3_BYPASS;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #elif defined(USE_PWR_SMPS_2V5_SUPPLIES_EXT) && defined(SMPS)
   /* Exit Run* mode */
   PWR->CR3 = (PWR->CR3 & ~(PWR_CR3_LDOEN)) | PWR_CR3_SMPSLEVEL_1 | PWR_CR3_SMPSEXTHP | PWR_CR3_SMPSEN | PWR_CR3_BYPASS;
   /* Wait till voltage level flag is set */
-  while ((PWR->CSR1 & PWR_CSR1_ACTVOSRDY) == 0U)
-  {}
+  SystemInit_WaitActvosrdyTimeout();
 #else
   /* No system power supply configuration is selected at exit Run* mode */
 #endif /* USE_PWR_LDO_SUPPLY */
@@ -552,3 +553,4 @@ void ExitRun0Mode(void)
 /**
   * @}
   */
+

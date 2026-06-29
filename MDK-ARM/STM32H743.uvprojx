@@ -189,7 +189,7 @@
             <hadIRAM2>1</hadIRAM2>
             <hadIROM2>0</hadIROM2>
             <StupSel>8</StupSel>
-            <useUlib>0</useUlib>
+            <useUlib>1</useUlib>
             <EndSel>0</EndSel>
             <uLtcg>0</uLtcg>
             <nSecure>0</nSecure>
@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>USE_PWR_LDO_SUPPLY,USE_HAL_DRIVER,STM32H743xx</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Middlewares/ST/AI/Inc;../X-CUBE-AI/App;../Drivers/STM32H7xx_HAL_Driver/Inc;../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32H7xx/Include;../Drivers/CMSIS/Include</IncludePath>
+              <IncludePath>../Core/Inc;../Middlewares/ST/AI/Inc;../Middlewares/VL53L5CX/modules;../Middlewares/VL53L5CX/porting;../X-CUBE-AI/App;../Drivers/STM32H7xx_HAL_Driver/Inc;../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32H7xx/Include;../Drivers/CMSIS/Include</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -439,6 +439,21 @@
               <FilePath>../Core/Src/gpio.c</FilePath>
             </File>
             <File>
+              <FileName>ser_mfcc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/ser_mfcc.c</FilePath>
+            </File>
+            <File>
+              <FileName>audio_capture.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/audio_capture.c</FilePath>
+            </File>
+            <File>
+              <FileName>tof_capture.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/tof_capture.c</FilePath>
+            </File>
+            <File>
               <FileName>stm32h7xx_it.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/stm32h7xx_it.c</FilePath>
@@ -447,6 +462,21 @@
               <FileName>stm32h7xx_hal_msp.c</FileName>
               <FileType>1</FileType>
               <FilePath>../Core/Src/stm32h7xx_hal_msp.c</FilePath>
+            </File>
+            <File>
+              <FileName>audio_capture_stm32.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/audio_capture_stm32.c</FilePath>
+            </File>
+            <File>
+              <FileName>tof_capture_vl53l5cx.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/tof_capture_vl53l5cx.c</FilePath>
+            </File>
+            <File>
+              <FileName>vl53l5cx_sensor.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Core/Src/vl53l5cx_sensor.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -558,6 +588,16 @@
               <FileType>1</FileType>
               <FilePath>../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.c</FilePath>
             </File>
+            <File>
+              <FileName>stm32h7xx_hal_sai.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sai.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32h7xx_hal_sai_ex.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sai_ex.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -577,6 +617,21 @@
               <FileName>NetworkRuntime1020_CM7_Keil.lib</FileName>
               <FileType>4</FileType>
               <FilePath>../Middlewares/ST/AI/Lib/NetworkRuntime1020_CM7_Keil.lib</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Middlewares/VL53L5CX</GroupName>
+          <Files>
+            <File>
+              <FileName>platform.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Middlewares/VL53L5CX/porting/platform.c</FilePath>
+            </File>
+            <File>
+              <FileName>vl53l5cx_api.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>../Middlewares/VL53L5CX/modules/vl53l5cx_api.c</FilePath>
             </File>
           </Files>
         </Group>

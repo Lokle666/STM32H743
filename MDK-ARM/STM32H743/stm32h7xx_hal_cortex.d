@@ -32,3 +32,5 @@ stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_
 stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_i2c_ex.h
 stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_pwr.h
 stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_pwr_ex.h
+stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_sai.h
+stm32h743\stm32h7xx_hal_cortex.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_sai_ex.h
