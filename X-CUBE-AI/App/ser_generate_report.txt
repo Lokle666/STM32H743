@@ -1,0 +1,787 @@
+ST Edge AI Core v2.2.0-20266 2adc00962
+Created date          : 2026-06-24 17:03:50
+Parameters            : generate --target stm32h7 --name ser -m D:/pytorchproject/outputs_itcn_ser_gd_multiscale_v6_casia_noise_3class/ser_gd_multiscale_inception_v6_3class_1x98x39_static.onnx --compression none --verbosity 1 --workspace C:/Users/10350/AppData/Local/Temp/mxAI_workspace1911668951370010075315060446013334 --output C:/Users/10350/.stm32cubemx/network_output
+
+Exec/report summary (generate)
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+model file         :   D:\pytorchproject\outputs_itcn_ser_gd_multiscale_v6_casia_noise_3class\ser_gd_multiscale_inception_v6_3class_1x98x39_static.onnx   
+type               :   onnx                                                                                                                               
+c_name             :   ser                                                                                                                                
+compression        :   none                                                                                                                               
+options            :   allocate-inputs, allocate-outputs                                                                                                  
+optimization       :   balanced                                                                                                                           
+target/series      :   stm32h7                                                                                                                            
+workspace dir      :   C:\Users\10350\AppData\Local\Temp\mxAI_workspace1911668951370010075315060446013334                                                 
+output dir         :   C:\Users\10350\.stm32cubemx\network_output                                                                                         
+model_fmt          :   float                                                                                                                              
+model_name         :   ser_gd_multiscale_inception_v6_3class_1x98x39_static                                                                               
+model_hash         :   0xbe496c305b97c1a4ea5f7bd2d2af372f                                                                                                 
+params #           :   131,051 items (511.92 KiB)                                                                                                         
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+input 1/1          :   'input', f32(1x98x39x1), 14.93 KBytes, activations                                                                                 
+output 1/1         :   'logits', f32(1x3), 12 Bytes, activations                                                                                          
+macc               :   12,117,519                                                                                                                         
+weights (ro)       :   524,204 B (511.92 KiB) (1 segment)                                                                                                 
+activations (rw)   :   236,640 B (231.09 KiB) (1 segment) *                                                                                               
+ram (total)        :   236,640 B (231.09 KiB) = 236,640 + 0 + 0                                                                                           
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+(*) 'input'/'output' buffers are allocated in the activations buffer
+
+Model name - ser_gd_multiscale_inception_v6_3class_1x98x39_static
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+m_id   layer (type,original)                                 oshape                 param/size              macc                     connected to   | c_size         c_macc           c_type              
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+59     classifier_weight (Placeholder, Gemm)                 [b:3,c:64]             192/768                                                         | +12(+1.6%)     +195(+100.0%)    Dense_[o][58]       
+       classifier_bias (Placeholder, Gemm)                   [b:3]                  3/12                                                            | -12(-100.0%)                    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+0      input (Input, )                                       [b:1,h:98,w:39,c:1]                                                                    |                                 
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+1      _stem_conv_Conv_output_0 (Conv2D, Conv)               [b:1,h:49,w:20,c:16]   160/640              141,136                            input   |                                 Conv2D_[0]          
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+2      _stem_relu_Relu_output_0 (Nonlinearity, Relu)         [b:1,h:49,w:20,c:16]                         15,680         _stem_conv_Conv_output_0   |                                 Nonlinearity_[1]    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+3      _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:4]    68/272                62,724         _stem_relu_Relu_output_0   |                                 Conv2D_[14]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+4      _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:4]                           3,920   _inception1_branch..v_output_0   |                                 Nonlinearity_[15]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+5      _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:8]    136/544              125,448         _stem_relu_Relu_output_0   |                                 Conv2D_[10]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+6      _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:8]                           7,840   _inception1_branch..v_output_0   |                                 Nonlinearity_[11]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+7      _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:8]    584/2,336            564,488   _inception1_branch..u_output_0   |                                 Conv2D_[12]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+8      _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:8]                           7,840   _inception1_branch..v_output_0   |                                 Nonlinearity_[13]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+9      _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:4]    68/272                62,724         _stem_relu_Relu_output_0   |                                 Conv2D_[6]          
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+10     _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:4]                           3,920   _inception1_branch..v_output_0   |                                 Nonlinearity_[7]    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+11     _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:8]    808/3,232            784,008   _inception1_branch..u_output_0   |                                 Conv2D_[8]          
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+12     _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:8]                           7,840   _inception1_branch..v_output_0   |                                 Nonlinearity_[9]    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+13     _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:4]    68/272                62,724         _stem_relu_Relu_output_0   |                                 Conv2D_[2]          
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+14     _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:4]                           3,920   _inception1_branch..v_output_0   |                                 Nonlinearity_[3]    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+15     _inception1_branch..v_output_0 (Conv2D, Conv)         [b:1,h:49,w:20,c:4]    148/592              141,124   _inception1_branch..u_output_0   |                                 Conv2D_[4]          
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+16     _inception1_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:49,w:20,c:4]                           3,920   _inception1_branch..v_output_0   |                                 Nonlinearity_[5]    
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+17     _inception1_Concat_output_0 (Concat, Concat)          [b:1,h:49,w:20,c:24]                                  _inception1_branch..u_output_0   |                                 Concat_[16]         
+                                                                                                                   _inception1_branch..u_output_0   | 
+                                                                                                                   _inception1_branch..u_output_0   | 
+                                                                                                                   _inception1_branch..u_output_0   | 
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+18     _down1_down_conv_Conv_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:24]   5,208/20,832       1,296,024      _inception1_Concat_output_0   |                                 Conv2D_[17]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+19     _down1_down_relu_Relu_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:24]                          6,000   _down1_down_conv_Conv_output_0   |                                 Nonlinearity_[18]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+20     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:6]    150/600               36,006   _down1_down_relu_Relu_output_0   |                                 Conv2D_[31]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+21     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:6]                           1,500   _inception2_branch..v_output_0   |                                 Nonlinearity_[32]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+22     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:12]   300/1,200             72,012   _down1_down_relu_Relu_output_0   |                                 Conv2D_[27]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+23     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:12]                          3,000   _inception2_branch..v_output_0   |                                 Nonlinearity_[28]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+24     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:12]   1,308/5,232          324,012   _inception2_branch..u_output_0   |                                 Conv2D_[29]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+25     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:12]                          3,000   _inception2_branch..v_output_0   |                                 Nonlinearity_[30]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+26     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:6]    150/600               36,006   _down1_down_relu_Relu_output_0   |                                 Conv2D_[23]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+27     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:6]                           1,500   _inception2_branch..v_output_0   |                                 Nonlinearity_[24]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+28     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:12]   1,812/7,248          450,012   _inception2_branch..u_output_0   |                                 Conv2D_[25]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+29     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:12]                          3,000   _inception2_branch..v_output_0   |                                 Nonlinearity_[26]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+30     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:6]    150/600               36,006   _down1_down_relu_Relu_output_0   |                                 Conv2D_[19]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+31     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:6]                           1,500   _inception2_branch..v_output_0   |                                 Nonlinearity_[20]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+32     _inception2_branch..v_output_0 (Conv2D, Conv)         [b:1,h:25,w:10,c:6]    330/1,320             81,006   _inception2_branch..u_output_0   |                                 Conv2D_[21]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+33     _inception2_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:25,w:10,c:6]                           1,500   _inception2_branch..v_output_0   |                                 Nonlinearity_[22]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+34     _inception2_Concat_output_0 (Concat, Concat)          [b:1,h:25,w:10,c:36]                                  _inception2_branch..u_output_0   |                                 Concat_[33]         
+                                                                                                                   _inception2_branch..u_output_0   | 
+                                                                                                                   _inception2_branch..u_output_0   | 
+                                                                                                                   _inception2_branch..u_output_0   | 
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+35     _down2_down_conv_Conv_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:32]    10,400/41,600        673,952      _inception2_Concat_output_0   |                                 Conv2D_[34]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+36     _down2_down_relu_Relu_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:32]                           2,080   _down2_down_conv_Conv_output_0   |                                 Nonlinearity_[35]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+37     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:8]     264/1,056             16,648   _down2_down_relu_Relu_output_0   |                                 Conv2D_[48]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+38     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:8]                              520   _inception3_branch..v_output_0   |                                 Nonlinearity_[49]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+39     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:16]    528/2,112             33,296   _down2_down_relu_Relu_output_0   |                                 Conv2D_[44]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+40     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:16]                           1,040   _inception3_branch..v_output_0   |                                 Nonlinearity_[45]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+41     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:16]    2,320/9,280          149,776   _inception3_branch..u_output_0   |                                 Conv2D_[46]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+42     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:16]                           1,040   _inception3_branch..v_output_0   |                                 Nonlinearity_[47]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+43     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:8]     264/1,056             16,648   _down2_down_relu_Relu_output_0   |                                 Conv2D_[40]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+44     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:8]                              520   _inception3_branch..v_output_0   |                                 Nonlinearity_[41]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+45     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:16]    3,216/12,864         208,016   _inception3_branch..u_output_0   |                                 Conv2D_[42]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+46     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:16]                           1,040   _inception3_branch..v_output_0   |                                 Nonlinearity_[43]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+47     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:8]     264/1,056             16,648   _down2_down_relu_Relu_output_0   |                                 Conv2D_[36]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+48     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:8]                              520   _inception3_branch..v_output_0   |                                 Nonlinearity_[37]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+49     _inception3_branch..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:8]     584/2,336             37,448   _inception3_branch..u_output_0   |                                 Conv2D_[38]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+50     _inception3_branch..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:8]                              520   _inception3_branch..v_output_0   |                                 Nonlinearity_[39]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+51     _inception3_Concat_output_0 (Concat, Concat)          [b:1,h:13,w:5,c:48]                                   _inception3_branch..u_output_0   |                                 Concat_[50]         
+                                                                                                                   _inception3_branch..u_output_0   | 
+                                                                                                                   _inception3_branch..u_output_0   | 
+                                                                                                                   _inception3_branch..u_output_0   | 
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+52     _deep_conv_conv_Conv_output_0 (Conv2D, Conv)          [b:1,h:13,w:5,c:64]    76,864/307,456     4,992,064      _inception3_Concat_output_0   |                                 Conv2D_[51]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+53     _deep_conv_relu_Relu_output_0 (Nonlinearity, Relu)    [b:1,h:13,w:5,c:64]                           4,160    _deep_conv_conv_Conv_output_0   |                                 Nonlinearity_[52]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+54     _cepstral_refine_c..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:64]    12,352/49,408        798,784    _deep_conv_relu_Relu_output_0   |                                 Conv2D_[53]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+55     _cepstral_refine_r..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:64]                           4,160   _cepstral_refine_c..v_output_0   |                                 Nonlinearity_[54]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+56     _temporal_refine_c..v_output_0 (Conv2D, Conv)         [b:1,h:13,w:5,c:64]    12,352/49,408        798,784   _cepstral_refine_r..u_output_0   |                                 Conv2D_[55]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+57     _temporal_refine_r..u_output_0 (Nonlinearity, Relu)   [b:1,h:13,w:5,c:64]                           4,160   _temporal_refine_c..v_output_0   |                                 Nonlinearity_[56]   
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+58     _ReduceMean_output_0 (Reduce, ReduceMean)             [b:1,c:64]                                    8,320   _temporal_refine_r..u_output_0   |                -4,160(-50.0%)   Reduce_[57]         
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+59     logits (Gemm, Gemm)                                   [b:1,c:3]                                       195             _ReduceMean_output_0   |                -195(-100.0%)    
+                                                                                                                                classifier_weight   | 
+                                                                                                                                  classifier_bias   | 
+------ ----------------------------------------------------- ---------------------- ---------------- ----------- -------------------------------- --- -------------- ---------------- ------------------- 
+model/c-model: macc=12,121,679/12,117,519 -4,160(-0.0%) weights=524,204/524,204  activations=--/236,640 io=--/0
+
+
+
+Generated C-graph summary
+------------------------------------------------------------------------------------------------------------------------
+model name            : ser_gd_multiscale_inception_v6_3class_1x98x39_static
+c-name                : ser
+c-node #              : 59
+c-array #             : 143
+activations size      : 236640 (1 segment)
+weights size          : 524204 (1 segment)
+macc                  : 12117519
+inputs                : ['input_output']
+outputs               : ['logits_output']
+
+C-Arrays (143)
+------ ------------------------------------------------------------------- -------------- ------------------------- ------------- --------- 
+c_id   name (*_array)                                                      item/size      domain/mem-pool           c-type        comment   
+------ ------------------------------------------------------------------- -------------- ------------------------- ------------- --------- 
+0      _ReduceMean_output_0_output                                         64/256         activations/**default**   float                   
+1      _cepstral_refine_conv_Conv_output_0_bias                            64/256         weights/weights           const float             
+2      _cepstral_refine_conv_Conv_output_0_output                          4160/16640     activations/**default**   float                   
+3      _cepstral_refine_conv_Conv_output_0_scratch0                        192/768        activations/**default**   float                   
+4      _cepstral_refine_conv_Conv_output_0_weights                         12288/49152    weights/weights           const float             
+5      _cepstral_refine_relu_Relu_output_0_output                          4160/16640     activations/**default**   float                   
+6      _deep_conv_conv_Conv_output_0_bias                                  64/256         weights/weights           const float             
+7      _deep_conv_conv_Conv_output_0_output                                4160/16640     activations/**default**   float                   
+8      _deep_conv_conv_Conv_output_0_scratch0                              1200/4800      activations/**default**   float                   
+9      _deep_conv_conv_Conv_output_0_weights                               76800/307200   weights/weights           const float             
+10     _deep_conv_relu_Relu_output_0_output                                4160/16640     activations/**default**   float                   
+11     _down1_down_conv_Conv_output_0_bias                                 24/96          weights/weights           const float             
+12     _down1_down_conv_Conv_output_0_output                               6000/24000     activations/**default**   float                   
+13     _down1_down_conv_Conv_output_0_scratch0                             216/864        activations/**default**   float                   
+14     _down1_down_conv_Conv_output_0_weights                              5184/20736     weights/weights           const float             
+15     _down1_down_relu_Relu_output_0_output                               6000/24000     activations/**default**   float                   
+16     _down2_down_conv_Conv_output_0_bias                                 32/128         weights/weights           const float             
+17     _down2_down_conv_Conv_output_0_output                               2080/8320      activations/**default**   float                   
+18     _down2_down_conv_Conv_output_0_scratch0                             324/1296       activations/**default**   float                   
+19     _down2_down_conv_Conv_output_0_weights                              10368/41472    weights/weights           const float             
+20     _down2_down_relu_Relu_output_0_output                               2080/8320      activations/**default**   float                   
+21     _inception1_Concat_output_0_output                                  23520/94080    activations/**default**   float                   
+22     _inception1_branch1_conv_Conv_output_0_bias                         4/16           weights/weights           const float             
+23     _inception1_branch1_conv_Conv_output_0_output                       3920/15680     activations/**default**   float                   
+24     _inception1_branch1_conv_Conv_output_0_scratch0                     16/64          activations/**default**   float                   
+25     _inception1_branch1_conv_Conv_output_0_weights                      64/256         weights/weights           const float             
+26     _inception1_branch1_relu_Relu_output_0_output                       3920/15680     activations/**default**   float                   
+27     _inception1_branch3_branch3_0_conv_Conv_output_0_bias               8/32           weights/weights           const float             
+28     _inception1_branch3_branch3_0_conv_Conv_output_0_output             7840/31360     activations/**default**   float                   
+29     _inception1_branch3_branch3_0_conv_Conv_output_0_scratch0           16/64          activations/**default**   float                   
+30     _inception1_branch3_branch3_0_conv_Conv_output_0_weights            128/512        weights/weights           const float             
+31     _inception1_branch3_branch3_0_relu_Relu_output_0_output             7840/31360     activations/**default**   float                   
+32     _inception1_branch3_branch3_1_conv_Conv_output_0_bias               8/32           weights/weights           const float             
+33     _inception1_branch3_branch3_1_conv_Conv_output_0_output             7840/31360     activations/**default**   float                   
+34     _inception1_branch3_branch3_1_conv_Conv_output_0_scratch0           72/288         activations/**default**   float                   
+35     _inception1_branch3_branch3_1_conv_Conv_output_0_weights            576/2304       weights/weights           const float             
+36     _inception1_branch3_branch3_1_relu_Relu_output_0_output             7840/31360     activations/**default**   float                   
+37     _inception1_branch5_branch5_0_conv_Conv_output_0_bias               4/16           weights/weights           const float             
+38     _inception1_branch5_branch5_0_conv_Conv_output_0_output             3920/15680     activations/**default**   float                   
+39     _inception1_branch5_branch5_0_conv_Conv_output_0_scratch0           16/64          activations/**default**   float                   
+40     _inception1_branch5_branch5_0_conv_Conv_output_0_weights            64/256         weights/weights           const float             
+41     _inception1_branch5_branch5_0_relu_Relu_output_0_output             3920/15680     activations/**default**   float                   
+42     _inception1_branch5_branch5_1_conv_Conv_output_0_bias               8/32           weights/weights           const float             
+43     _inception1_branch5_branch5_1_conv_Conv_output_0_output             7840/31360     activations/**default**   float                   
+44     _inception1_branch5_branch5_1_conv_Conv_output_0_scratch0           100/400        activations/**default**   float                   
+45     _inception1_branch5_branch5_1_conv_Conv_output_0_weights            800/3200       weights/weights           const float             
+46     _inception1_branch5_branch5_1_relu_Relu_output_0_output             7840/31360     activations/**default**   float                   
+47     _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_bias       4/16           weights/weights           const float             
+48     _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_output     3920/15680     activations/**default**   float                   
+49     _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0   16/64          activations/**default**   float                   
+50     _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_weights    64/256         weights/weights           const float             
+51     _inception1_branch_proj_branch_proj_0_relu_Relu_output_0_output     3920/15680     activations/**default**   float                   
+52     _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_bias       4/16           weights/weights           const float             
+53     _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_output     3920/15680     activations/**default**   float                   
+54     _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0   36/144         activations/**default**   float                   
+55     _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_weights    144/576        weights/weights           const float             
+56     _inception1_branch_proj_branch_proj_1_relu_Relu_output_0_output     3920/15680     activations/**default**   float                   
+57     _inception2_Concat_output_0_output                                  9000/36000     activations/**default**   float                   
+58     _inception2_branch1_conv_Conv_output_0_bias                         6/24           weights/weights           const float             
+59     _inception2_branch1_conv_Conv_output_0_output                       1500/6000      activations/**default**   float                   
+60     _inception2_branch1_conv_Conv_output_0_scratch0                     24/96          activations/**default**   float                   
+61     _inception2_branch1_conv_Conv_output_0_weights                      144/576        weights/weights           const float             
+62     _inception2_branch1_relu_Relu_output_0_output                       1500/6000      activations/**default**   float                   
+63     _inception2_branch3_branch3_0_conv_Conv_output_0_bias               12/48          weights/weights           const float             
+64     _inception2_branch3_branch3_0_conv_Conv_output_0_output             3000/12000     activations/**default**   float                   
+65     _inception2_branch3_branch3_0_conv_Conv_output_0_scratch0           24/96          activations/**default**   float                   
+66     _inception2_branch3_branch3_0_conv_Conv_output_0_weights            288/1152       weights/weights           const float             
+67     _inception2_branch3_branch3_0_relu_Relu_output_0_output             3000/12000     activations/**default**   float                   
+68     _inception2_branch3_branch3_1_conv_Conv_output_0_bias               12/48          weights/weights           const float             
+69     _inception2_branch3_branch3_1_conv_Conv_output_0_output             3000/12000     activations/**default**   float                   
+70     _inception2_branch3_branch3_1_conv_Conv_output_0_scratch0           108/432        activations/**default**   float                   
+71     _inception2_branch3_branch3_1_conv_Conv_output_0_weights            1296/5184      weights/weights           const float             
+72     _inception2_branch3_branch3_1_relu_Relu_output_0_output             3000/12000     activations/**default**   float                   
+73     _inception2_branch5_branch5_0_conv_Conv_output_0_bias               6/24           weights/weights           const float             
+74     _inception2_branch5_branch5_0_conv_Conv_output_0_output             1500/6000      activations/**default**   float                   
+75     _inception2_branch5_branch5_0_conv_Conv_output_0_scratch0           24/96          activations/**default**   float                   
+76     _inception2_branch5_branch5_0_conv_Conv_output_0_weights            144/576        weights/weights           const float             
+77     _inception2_branch5_branch5_0_relu_Relu_output_0_output             1500/6000      activations/**default**   float                   
+78     _inception2_branch5_branch5_1_conv_Conv_output_0_bias               12/48          weights/weights           const float             
+79     _inception2_branch5_branch5_1_conv_Conv_output_0_output             3000/12000     activations/**default**   float                   
+80     _inception2_branch5_branch5_1_conv_Conv_output_0_scratch0           150/600        activations/**default**   float                   
+81     _inception2_branch5_branch5_1_conv_Conv_output_0_weights            1800/7200      weights/weights           const float             
+82     _inception2_branch5_branch5_1_relu_Relu_output_0_output             3000/12000     activations/**default**   float                   
+83     _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_bias       6/24           weights/weights           const float             
+84     _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_output     1500/6000      activations/**default**   float                   
+85     _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0   24/96          activations/**default**   float                   
+86     _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_weights    144/576        weights/weights           const float             
+87     _inception2_branch_proj_branch_proj_0_relu_Relu_output_0_output     1500/6000      activations/**default**   float                   
+88     _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_bias       6/24           weights/weights           const float             
+89     _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_output     1500/6000      activations/**default**   float                   
+90     _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0   54/216         activations/**default**   float                   
+91     _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_weights    324/1296       weights/weights           const float             
+92     _inception2_branch_proj_branch_proj_1_relu_Relu_output_0_output     1500/6000      activations/**default**   float                   
+93     _inception3_Concat_output_0_output                                  3120/12480     activations/**default**   float                   
+94     _inception3_branch1_conv_Conv_output_0_bias                         8/32           weights/weights           const float             
+95     _inception3_branch1_conv_Conv_output_0_output                       520/2080       activations/**default**   float                   
+96     _inception3_branch1_conv_Conv_output_0_scratch0                     32/128         activations/**default**   float                   
+97     _inception3_branch1_conv_Conv_output_0_weights                      256/1024       weights/weights           const float             
+98     _inception3_branch1_relu_Relu_output_0_output                       520/2080       activations/**default**   float                   
+99     _inception3_branch3_branch3_0_conv_Conv_output_0_bias               16/64          weights/weights           const float             
+100    _inception3_branch3_branch3_0_conv_Conv_output_0_output             1040/4160      activations/**default**   float                   
+101    _inception3_branch3_branch3_0_conv_Conv_output_0_scratch0           32/128         activations/**default**   float                   
+102    _inception3_branch3_branch3_0_conv_Conv_output_0_weights            512/2048       weights/weights           const float             
+103    _inception3_branch3_branch3_0_relu_Relu_output_0_output             1040/4160      activations/**default**   float                   
+104    _inception3_branch3_branch3_1_conv_Conv_output_0_bias               16/64          weights/weights           const float             
+105    _inception3_branch3_branch3_1_conv_Conv_output_0_output             1040/4160      activations/**default**   float                   
+106    _inception3_branch3_branch3_1_conv_Conv_output_0_scratch0           144/576        activations/**default**   float                   
+107    _inception3_branch3_branch3_1_conv_Conv_output_0_weights            2304/9216      weights/weights           const float             
+108    _inception3_branch3_branch3_1_relu_Relu_output_0_output             1040/4160      activations/**default**   float                   
+109    _inception3_branch5_branch5_0_conv_Conv_output_0_bias               8/32           weights/weights           const float             
+110    _inception3_branch5_branch5_0_conv_Conv_output_0_output             520/2080       activations/**default**   float                   
+111    _inception3_branch5_branch5_0_conv_Conv_output_0_scratch0           32/128         activations/**default**   float                   
+112    _inception3_branch5_branch5_0_conv_Conv_output_0_weights            256/1024       weights/weights           const float             
+113    _inception3_branch5_branch5_0_relu_Relu_output_0_output             520/2080       activations/**default**   float                   
+114    _inception3_branch5_branch5_1_conv_Conv_output_0_bias               16/64          weights/weights           const float             
+115    _inception3_branch5_branch5_1_conv_Conv_output_0_output             1040/4160      activations/**default**   float                   
+116    _inception3_branch5_branch5_1_conv_Conv_output_0_scratch0           200/800        activations/**default**   float                   
+117    _inception3_branch5_branch5_1_conv_Conv_output_0_weights            3200/12800     weights/weights           const float             
+118    _inception3_branch5_branch5_1_relu_Relu_output_0_output             1040/4160      activations/**default**   float                   
+119    _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_bias       8/32           weights/weights           const float             
+120    _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_output     520/2080       activations/**default**   float                   
+121    _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0   32/128         activations/**default**   float                   
+122    _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_weights    256/1024       weights/weights           const float             
+123    _inception3_branch_proj_branch_proj_0_relu_Relu_output_0_output     520/2080       activations/**default**   float                   
+124    _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_bias       8/32           weights/weights           const float             
+125    _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_output     520/2080       activations/**default**   float                   
+126    _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0   72/288         activations/**default**   float                   
+127    _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_weights    576/2304       weights/weights           const float             
+128    _inception3_branch_proj_branch_proj_1_relu_Relu_output_0_output     520/2080       activations/**default**   float                   
+129    _stem_conv_Conv_output_0_bias                                       16/64          weights/weights           const float             
+130    _stem_conv_Conv_output_0_output                                     15680/62720    activations/**default**   float                   
+131    _stem_conv_Conv_output_0_scratch0                                   9/36           activations/**default**   float                   
+132    _stem_conv_Conv_output_0_weights                                    144/576        weights/weights           const float             
+133    _stem_relu_Relu_output_0_output                                     15680/62720    activations/**default**   float                   
+134    _temporal_refine_conv_Conv_output_0_bias                            64/256         weights/weights           const float             
+135    _temporal_refine_conv_Conv_output_0_output                          4160/16640     activations/**default**   float                   
+136    _temporal_refine_conv_Conv_output_0_scratch0                        192/768        activations/**default**   float                   
+137    _temporal_refine_conv_Conv_output_0_weights                         12288/49152    weights/weights           const float             
+138    _temporal_refine_relu_Relu_output_0_output                          4160/16640     activations/**default**   float                   
+139    input_output                                                        3822/15288     activations/**default**   float         /input    
+140    logits_bias                                                         3/12           weights/weights           const float             
+141    logits_output                                                       3/12           activations/**default**   float         /output   
+142    logits_weights                                                      192/768        weights/weights           const float             
+------ ------------------------------------------------------------------- -------------- ------------------------- ------------- --------- 
+
+C-Layers (59)
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+c_id   name (*_layer)                                             id   layer_type      macc      rom      tensors                                                                shape (array id)        
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+0      _stem_conv_Conv_output_0                                   1    Conv2D          141136    640      I: input_output                                                        f32(1x98x39x1) (139)    
+                                                                                                          S: _stem_conv_Conv_output_0_scratch0                                                           
+                                                                                                          W: _stem_conv_Conv_output_0_weights                                    f32(16x3x3x1) (132)     
+                                                                                                          W: _stem_conv_Conv_output_0_bias                                       f32(16) (129)           
+                                                                                                          O: _stem_conv_Conv_output_0_output                                     f32(1x49x20x16) (130)   
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+1      _stem_relu_Relu_output_0                                   2    Nonlinearity    15680     0        I: _stem_conv_Conv_output_0_output                                     f32(1x49x20x16) (130)   
+                                                                                                          O: _stem_relu_Relu_output_0_output                                     f32(1x49x20x16) (133)   
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+2      _inception1_branch_proj_branch_proj_0_conv_Conv_output_0   13   Conv2D          62724     272      I: _stem_relu_Relu_output_0_output                                     f32(1x49x20x16) (133)   
+                                                                                                          S: _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_weights    f32(4x1x1x16) (50)      
+                                                                                                          W: _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_bias       f32(4) (47)             
+                                                                                                          O: _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x49x20x4) (48)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+3      _inception1_branch_proj_branch_proj_0_relu_Relu_output_0   14   Nonlinearity    3920      0        I: _inception1_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x49x20x4) (48)     
+                                                                                                          O: _inception1_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x49x20x4) (51)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+4      _inception1_branch_proj_branch_proj_1_conv_Conv_output_0   15   Conv2D          141124    592      I: _inception1_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x49x20x4) (51)     
+                                                                                                          S: _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_weights    f32(4x3x3x4) (55)       
+                                                                                                          W: _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_bias       f32(4) (52)             
+                                                                                                          O: _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x49x20x4) (53)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+5      _inception1_branch_proj_branch_proj_1_relu_Relu_output_0   16   Nonlinearity    3920      0        I: _inception1_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x49x20x4) (53)     
+                                                                                                          O: _inception1_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x49x20x4) (56)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+6      _inception1_branch5_branch5_0_conv_Conv_output_0           9    Conv2D          62724     272      I: _stem_relu_Relu_output_0_output                                     f32(1x49x20x16) (133)   
+                                                                                                          S: _inception1_branch5_branch5_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception1_branch5_branch5_0_conv_Conv_output_0_weights            f32(4x1x1x16) (40)      
+                                                                                                          W: _inception1_branch5_branch5_0_conv_Conv_output_0_bias               f32(4) (37)             
+                                                                                                          O: _inception1_branch5_branch5_0_conv_Conv_output_0_output             f32(1x49x20x4) (38)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+7      _inception1_branch5_branch5_0_relu_Relu_output_0           10   Nonlinearity    3920      0        I: _inception1_branch5_branch5_0_conv_Conv_output_0_output             f32(1x49x20x4) (38)     
+                                                                                                          O: _inception1_branch5_branch5_0_relu_Relu_output_0_output             f32(1x49x20x4) (41)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+8      _inception1_branch5_branch5_1_conv_Conv_output_0           11   Conv2D          784008    3232     I: _inception1_branch5_branch5_0_relu_Relu_output_0_output             f32(1x49x20x4) (41)     
+                                                                                                          S: _inception1_branch5_branch5_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception1_branch5_branch5_1_conv_Conv_output_0_weights            f32(8x5x5x4) (45)       
+                                                                                                          W: _inception1_branch5_branch5_1_conv_Conv_output_0_bias               f32(8) (42)             
+                                                                                                          O: _inception1_branch5_branch5_1_conv_Conv_output_0_output             f32(1x49x20x8) (43)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+9      _inception1_branch5_branch5_1_relu_Relu_output_0           12   Nonlinearity    7840      0        I: _inception1_branch5_branch5_1_conv_Conv_output_0_output             f32(1x49x20x8) (43)     
+                                                                                                          O: _inception1_branch5_branch5_1_relu_Relu_output_0_output             f32(1x49x20x8) (46)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+10     _inception1_branch3_branch3_0_conv_Conv_output_0           5    Conv2D          125448    544      I: _stem_relu_Relu_output_0_output                                     f32(1x49x20x16) (133)   
+                                                                                                          S: _inception1_branch3_branch3_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception1_branch3_branch3_0_conv_Conv_output_0_weights            f32(8x1x1x16) (30)      
+                                                                                                          W: _inception1_branch3_branch3_0_conv_Conv_output_0_bias               f32(8) (27)             
+                                                                                                          O: _inception1_branch3_branch3_0_conv_Conv_output_0_output             f32(1x49x20x8) (28)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+11     _inception1_branch3_branch3_0_relu_Relu_output_0           6    Nonlinearity    7840      0        I: _inception1_branch3_branch3_0_conv_Conv_output_0_output             f32(1x49x20x8) (28)     
+                                                                                                          O: _inception1_branch3_branch3_0_relu_Relu_output_0_output             f32(1x49x20x8) (31)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+12     _inception1_branch3_branch3_1_conv_Conv_output_0           7    Conv2D          564488    2336     I: _inception1_branch3_branch3_0_relu_Relu_output_0_output             f32(1x49x20x8) (31)     
+                                                                                                          S: _inception1_branch3_branch3_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception1_branch3_branch3_1_conv_Conv_output_0_weights            f32(8x3x3x8) (35)       
+                                                                                                          W: _inception1_branch3_branch3_1_conv_Conv_output_0_bias               f32(8) (32)             
+                                                                                                          O: _inception1_branch3_branch3_1_conv_Conv_output_0_output             f32(1x49x20x8) (33)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+13     _inception1_branch3_branch3_1_relu_Relu_output_0           8    Nonlinearity    7840      0        I: _inception1_branch3_branch3_1_conv_Conv_output_0_output             f32(1x49x20x8) (33)     
+                                                                                                          O: _inception1_branch3_branch3_1_relu_Relu_output_0_output             f32(1x49x20x8) (36)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+14     _inception1_branch1_conv_Conv_output_0                     3    Conv2D          62724     272      I: _stem_relu_Relu_output_0_output                                     f32(1x49x20x16) (133)   
+                                                                                                          S: _inception1_branch1_conv_Conv_output_0_scratch0                                             
+                                                                                                          W: _inception1_branch1_conv_Conv_output_0_weights                      f32(4x1x1x16) (25)      
+                                                                                                          W: _inception1_branch1_conv_Conv_output_0_bias                         f32(4) (22)             
+                                                                                                          O: _inception1_branch1_conv_Conv_output_0_output                       f32(1x49x20x4) (23)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+15     _inception1_branch1_relu_Relu_output_0                     4    Nonlinearity    3920      0        I: _inception1_branch1_conv_Conv_output_0_output                       f32(1x49x20x4) (23)     
+                                                                                                          O: _inception1_branch1_relu_Relu_output_0_output                       f32(1x49x20x4) (26)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+16     _inception1_Concat_output_0                                17   Concat          0         0        I: _inception1_branch1_relu_Relu_output_0_output                       f32(1x49x20x4) (26)     
+                                                                                                          I: _inception1_branch3_branch3_1_relu_Relu_output_0_output             f32(1x49x20x4) (26)     
+                                                                                                          I: _inception1_branch5_branch5_1_relu_Relu_output_0_output             f32(1x49x20x4) (26)     
+                                                                                                          I: _inception1_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x49x20x4) (26)     
+                                                                                                          O: _inception1_Concat_output_0_output                                  f32(1x49x20x24) (21)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+17     _down1_down_conv_Conv_output_0                             18   Conv2D          1296024   20832    I: _inception1_Concat_output_0_output                                  f32(1x49x20x24) (21)    
+                                                                                                          S: _down1_down_conv_Conv_output_0_scratch0                                                     
+                                                                                                          W: _down1_down_conv_Conv_output_0_weights                              f32(24x3x3x24) (14)     
+                                                                                                          W: _down1_down_conv_Conv_output_0_bias                                 f32(24) (11)            
+                                                                                                          O: _down1_down_conv_Conv_output_0_output                               f32(1x25x10x24) (12)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+18     _down1_down_relu_Relu_output_0                             19   Nonlinearity    6000      0        I: _down1_down_conv_Conv_output_0_output                               f32(1x25x10x24) (12)    
+                                                                                                          O: _down1_down_relu_Relu_output_0_output                               f32(1x25x10x24) (15)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+19     _inception2_branch_proj_branch_proj_0_conv_Conv_output_0   30   Conv2D          36006     600      I: _down1_down_relu_Relu_output_0_output                               f32(1x25x10x24) (15)    
+                                                                                                          S: _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_weights    f32(6x1x1x24) (86)      
+                                                                                                          W: _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_bias       f32(6) (83)             
+                                                                                                          O: _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x25x10x6) (84)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+20     _inception2_branch_proj_branch_proj_0_relu_Relu_output_0   31   Nonlinearity    1500      0        I: _inception2_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x25x10x6) (84)     
+                                                                                                          O: _inception2_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x25x10x6) (87)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+21     _inception2_branch_proj_branch_proj_1_conv_Conv_output_0   32   Conv2D          81006     1320     I: _inception2_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x25x10x6) (87)     
+                                                                                                          S: _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_weights    f32(6x3x3x6) (91)       
+                                                                                                          W: _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_bias       f32(6) (88)             
+                                                                                                          O: _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x25x10x6) (89)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+22     _inception2_branch_proj_branch_proj_1_relu_Relu_output_0   33   Nonlinearity    1500      0        I: _inception2_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x25x10x6) (89)     
+                                                                                                          O: _inception2_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x25x10x6) (92)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+23     _inception2_branch5_branch5_0_conv_Conv_output_0           26   Conv2D          36006     600      I: _down1_down_relu_Relu_output_0_output                               f32(1x25x10x24) (15)    
+                                                                                                          S: _inception2_branch5_branch5_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception2_branch5_branch5_0_conv_Conv_output_0_weights            f32(6x1x1x24) (76)      
+                                                                                                          W: _inception2_branch5_branch5_0_conv_Conv_output_0_bias               f32(6) (73)             
+                                                                                                          O: _inception2_branch5_branch5_0_conv_Conv_output_0_output             f32(1x25x10x6) (74)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+24     _inception2_branch5_branch5_0_relu_Relu_output_0           27   Nonlinearity    1500      0        I: _inception2_branch5_branch5_0_conv_Conv_output_0_output             f32(1x25x10x6) (74)     
+                                                                                                          O: _inception2_branch5_branch5_0_relu_Relu_output_0_output             f32(1x25x10x6) (77)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+25     _inception2_branch5_branch5_1_conv_Conv_output_0           28   Conv2D          450012    7248     I: _inception2_branch5_branch5_0_relu_Relu_output_0_output             f32(1x25x10x6) (77)     
+                                                                                                          S: _inception2_branch5_branch5_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception2_branch5_branch5_1_conv_Conv_output_0_weights            f32(12x5x5x6) (81)      
+                                                                                                          W: _inception2_branch5_branch5_1_conv_Conv_output_0_bias               f32(12) (78)            
+                                                                                                          O: _inception2_branch5_branch5_1_conv_Conv_output_0_output             f32(1x25x10x12) (79)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+26     _inception2_branch5_branch5_1_relu_Relu_output_0           29   Nonlinearity    3000      0        I: _inception2_branch5_branch5_1_conv_Conv_output_0_output             f32(1x25x10x12) (79)    
+                                                                                                          O: _inception2_branch5_branch5_1_relu_Relu_output_0_output             f32(1x25x10x12) (82)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+27     _inception2_branch3_branch3_0_conv_Conv_output_0           22   Conv2D          72012     1200     I: _down1_down_relu_Relu_output_0_output                               f32(1x25x10x24) (15)    
+                                                                                                          S: _inception2_branch3_branch3_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception2_branch3_branch3_0_conv_Conv_output_0_weights            f32(12x1x1x24) (66)     
+                                                                                                          W: _inception2_branch3_branch3_0_conv_Conv_output_0_bias               f32(12) (63)            
+                                                                                                          O: _inception2_branch3_branch3_0_conv_Conv_output_0_output             f32(1x25x10x12) (64)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+28     _inception2_branch3_branch3_0_relu_Relu_output_0           23   Nonlinearity    3000      0        I: _inception2_branch3_branch3_0_conv_Conv_output_0_output             f32(1x25x10x12) (64)    
+                                                                                                          O: _inception2_branch3_branch3_0_relu_Relu_output_0_output             f32(1x25x10x12) (67)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+29     _inception2_branch3_branch3_1_conv_Conv_output_0           24   Conv2D          324012    5232     I: _inception2_branch3_branch3_0_relu_Relu_output_0_output             f32(1x25x10x12) (67)    
+                                                                                                          S: _inception2_branch3_branch3_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception2_branch3_branch3_1_conv_Conv_output_0_weights            f32(12x3x3x12) (71)     
+                                                                                                          W: _inception2_branch3_branch3_1_conv_Conv_output_0_bias               f32(12) (68)            
+                                                                                                          O: _inception2_branch3_branch3_1_conv_Conv_output_0_output             f32(1x25x10x12) (69)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+30     _inception2_branch3_branch3_1_relu_Relu_output_0           25   Nonlinearity    3000      0        I: _inception2_branch3_branch3_1_conv_Conv_output_0_output             f32(1x25x10x12) (69)    
+                                                                                                          O: _inception2_branch3_branch3_1_relu_Relu_output_0_output             f32(1x25x10x12) (72)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+31     _inception2_branch1_conv_Conv_output_0                     20   Conv2D          36006     600      I: _down1_down_relu_Relu_output_0_output                               f32(1x25x10x24) (15)    
+                                                                                                          S: _inception2_branch1_conv_Conv_output_0_scratch0                                             
+                                                                                                          W: _inception2_branch1_conv_Conv_output_0_weights                      f32(6x1x1x24) (61)      
+                                                                                                          W: _inception2_branch1_conv_Conv_output_0_bias                         f32(6) (58)             
+                                                                                                          O: _inception2_branch1_conv_Conv_output_0_output                       f32(1x25x10x6) (59)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+32     _inception2_branch1_relu_Relu_output_0                     21   Nonlinearity    1500      0        I: _inception2_branch1_conv_Conv_output_0_output                       f32(1x25x10x6) (59)     
+                                                                                                          O: _inception2_branch1_relu_Relu_output_0_output                       f32(1x25x10x6) (62)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+33     _inception2_Concat_output_0                                34   Concat          0         0        I: _inception2_branch1_relu_Relu_output_0_output                       f32(1x25x10x6) (62)     
+                                                                                                          I: _inception2_branch3_branch3_1_relu_Relu_output_0_output             f32(1x25x10x6) (62)     
+                                                                                                          I: _inception2_branch5_branch5_1_relu_Relu_output_0_output             f32(1x25x10x6) (62)     
+                                                                                                          I: _inception2_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x25x10x6) (62)     
+                                                                                                          O: _inception2_Concat_output_0_output                                  f32(1x25x10x36) (57)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+34     _down2_down_conv_Conv_output_0                             35   Conv2D          673952    41600    I: _inception2_Concat_output_0_output                                  f32(1x25x10x36) (57)    
+                                                                                                          S: _down2_down_conv_Conv_output_0_scratch0                                                     
+                                                                                                          W: _down2_down_conv_Conv_output_0_weights                              f32(32x3x3x36) (19)     
+                                                                                                          W: _down2_down_conv_Conv_output_0_bias                                 f32(32) (16)            
+                                                                                                          O: _down2_down_conv_Conv_output_0_output                               f32(1x13x5x32) (17)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+35     _down2_down_relu_Relu_output_0                             36   Nonlinearity    2080      0        I: _down2_down_conv_Conv_output_0_output                               f32(1x13x5x32) (17)     
+                                                                                                          O: _down2_down_relu_Relu_output_0_output                               f32(1x13x5x32) (20)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+36     _inception3_branch_proj_branch_proj_0_conv_Conv_output_0   47   Conv2D          16648     1056     I: _down2_down_relu_Relu_output_0_output                               f32(1x13x5x32) (20)     
+                                                                                                          S: _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_weights    f32(8x1x1x32) (122)     
+                                                                                                          W: _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_bias       f32(8) (119)            
+                                                                                                          O: _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x13x5x8) (120)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+37     _inception3_branch_proj_branch_proj_0_relu_Relu_output_0   48   Nonlinearity    520       0        I: _inception3_branch_proj_branch_proj_0_conv_Conv_output_0_output     f32(1x13x5x8) (120)     
+                                                                                                          O: _inception3_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x13x5x8) (123)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+38     _inception3_branch_proj_branch_proj_1_conv_Conv_output_0   49   Conv2D          37448     2336     I: _inception3_branch_proj_branch_proj_0_relu_Relu_output_0_output     f32(1x13x5x8) (123)     
+                                                                                                          S: _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0                           
+                                                                                                          W: _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_weights    f32(8x3x3x8) (127)      
+                                                                                                          W: _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_bias       f32(8) (124)            
+                                                                                                          O: _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x13x5x8) (125)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+39     _inception3_branch_proj_branch_proj_1_relu_Relu_output_0   50   Nonlinearity    520       0        I: _inception3_branch_proj_branch_proj_1_conv_Conv_output_0_output     f32(1x13x5x8) (125)     
+                                                                                                          O: _inception3_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x13x5x8) (128)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+40     _inception3_branch5_branch5_0_conv_Conv_output_0           43   Conv2D          16648     1056     I: _down2_down_relu_Relu_output_0_output                               f32(1x13x5x32) (20)     
+                                                                                                          S: _inception3_branch5_branch5_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception3_branch5_branch5_0_conv_Conv_output_0_weights            f32(8x1x1x32) (112)     
+                                                                                                          W: _inception3_branch5_branch5_0_conv_Conv_output_0_bias               f32(8) (109)            
+                                                                                                          O: _inception3_branch5_branch5_0_conv_Conv_output_0_output             f32(1x13x5x8) (110)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+41     _inception3_branch5_branch5_0_relu_Relu_output_0           44   Nonlinearity    520       0        I: _inception3_branch5_branch5_0_conv_Conv_output_0_output             f32(1x13x5x8) (110)     
+                                                                                                          O: _inception3_branch5_branch5_0_relu_Relu_output_0_output             f32(1x13x5x8) (113)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+42     _inception3_branch5_branch5_1_conv_Conv_output_0           45   Conv2D          208016    12864    I: _inception3_branch5_branch5_0_relu_Relu_output_0_output             f32(1x13x5x8) (113)     
+                                                                                                          S: _inception3_branch5_branch5_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception3_branch5_branch5_1_conv_Conv_output_0_weights            f32(16x5x5x8) (117)     
+                                                                                                          W: _inception3_branch5_branch5_1_conv_Conv_output_0_bias               f32(16) (114)           
+                                                                                                          O: _inception3_branch5_branch5_1_conv_Conv_output_0_output             f32(1x13x5x16) (115)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+43     _inception3_branch5_branch5_1_relu_Relu_output_0           46   Nonlinearity    1040      0        I: _inception3_branch5_branch5_1_conv_Conv_output_0_output             f32(1x13x5x16) (115)    
+                                                                                                          O: _inception3_branch5_branch5_1_relu_Relu_output_0_output             f32(1x13x5x16) (118)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+44     _inception3_branch3_branch3_0_conv_Conv_output_0           39   Conv2D          33296     2112     I: _down2_down_relu_Relu_output_0_output                               f32(1x13x5x32) (20)     
+                                                                                                          S: _inception3_branch3_branch3_0_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception3_branch3_branch3_0_conv_Conv_output_0_weights            f32(16x1x1x32) (102)    
+                                                                                                          W: _inception3_branch3_branch3_0_conv_Conv_output_0_bias               f32(16) (99)            
+                                                                                                          O: _inception3_branch3_branch3_0_conv_Conv_output_0_output             f32(1x13x5x16) (100)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+45     _inception3_branch3_branch3_0_relu_Relu_output_0           40   Nonlinearity    1040      0        I: _inception3_branch3_branch3_0_conv_Conv_output_0_output             f32(1x13x5x16) (100)    
+                                                                                                          O: _inception3_branch3_branch3_0_relu_Relu_output_0_output             f32(1x13x5x16) (103)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+46     _inception3_branch3_branch3_1_conv_Conv_output_0           41   Conv2D          149776    9280     I: _inception3_branch3_branch3_0_relu_Relu_output_0_output             f32(1x13x5x16) (103)    
+                                                                                                          S: _inception3_branch3_branch3_1_conv_Conv_output_0_scratch0                                   
+                                                                                                          W: _inception3_branch3_branch3_1_conv_Conv_output_0_weights            f32(16x3x3x16) (107)    
+                                                                                                          W: _inception3_branch3_branch3_1_conv_Conv_output_0_bias               f32(16) (104)           
+                                                                                                          O: _inception3_branch3_branch3_1_conv_Conv_output_0_output             f32(1x13x5x16) (105)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+47     _inception3_branch3_branch3_1_relu_Relu_output_0           42   Nonlinearity    1040      0        I: _inception3_branch3_branch3_1_conv_Conv_output_0_output             f32(1x13x5x16) (105)    
+                                                                                                          O: _inception3_branch3_branch3_1_relu_Relu_output_0_output             f32(1x13x5x16) (108)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+48     _inception3_branch1_conv_Conv_output_0                     37   Conv2D          16648     1056     I: _down2_down_relu_Relu_output_0_output                               f32(1x13x5x32) (20)     
+                                                                                                          S: _inception3_branch1_conv_Conv_output_0_scratch0                                             
+                                                                                                          W: _inception3_branch1_conv_Conv_output_0_weights                      f32(8x1x1x32) (97)      
+                                                                                                          W: _inception3_branch1_conv_Conv_output_0_bias                         f32(8) (94)             
+                                                                                                          O: _inception3_branch1_conv_Conv_output_0_output                       f32(1x13x5x8) (95)      
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+49     _inception3_branch1_relu_Relu_output_0                     38   Nonlinearity    520       0        I: _inception3_branch1_conv_Conv_output_0_output                       f32(1x13x5x8) (95)      
+                                                                                                          O: _inception3_branch1_relu_Relu_output_0_output                       f32(1x13x5x8) (98)      
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+50     _inception3_Concat_output_0                                51   Concat          0         0        I: _inception3_branch1_relu_Relu_output_0_output                       f32(1x13x5x8) (98)      
+                                                                                                          I: _inception3_branch3_branch3_1_relu_Relu_output_0_output             f32(1x13x5x8) (98)      
+                                                                                                          I: _inception3_branch5_branch5_1_relu_Relu_output_0_output             f32(1x13x5x8) (98)      
+                                                                                                          I: _inception3_branch_proj_branch_proj_1_relu_Relu_output_0_output     f32(1x13x5x8) (98)      
+                                                                                                          O: _inception3_Concat_output_0_output                                  f32(1x13x5x48) (93)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+51     _deep_conv_conv_Conv_output_0                              52   Conv2D          4992064   307456   I: _inception3_Concat_output_0_output                                  f32(1x13x5x48) (93)     
+                                                                                                          S: _deep_conv_conv_Conv_output_0_scratch0                                                      
+                                                                                                          W: _deep_conv_conv_Conv_output_0_weights                               f32(64x5x5x48) (9)      
+                                                                                                          W: _deep_conv_conv_Conv_output_0_bias                                  f32(64) (6)             
+                                                                                                          O: _deep_conv_conv_Conv_output_0_output                                f32(1x13x5x64) (7)      
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+52     _deep_conv_relu_Relu_output_0                              53   Nonlinearity    4160      0        I: _deep_conv_conv_Conv_output_0_output                                f32(1x13x5x64) (7)      
+                                                                                                          O: _deep_conv_relu_Relu_output_0_output                                f32(1x13x5x64) (10)     
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+53     _cepstral_refine_conv_Conv_output_0                        54   Conv2D          798784    49408    I: _deep_conv_relu_Relu_output_0_output                                f32(1x13x5x64) (10)     
+                                                                                                          S: _cepstral_refine_conv_Conv_output_0_scratch0                                                
+                                                                                                          W: _cepstral_refine_conv_Conv_output_0_weights                         f32(64x1x3x64) (4)      
+                                                                                                          W: _cepstral_refine_conv_Conv_output_0_bias                            f32(64) (1)             
+                                                                                                          O: _cepstral_refine_conv_Conv_output_0_output                          f32(1x13x5x64) (2)      
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+54     _cepstral_refine_relu_Relu_output_0                        55   Nonlinearity    4160      0        I: _cepstral_refine_conv_Conv_output_0_output                          f32(1x13x5x64) (2)      
+                                                                                                          O: _cepstral_refine_relu_Relu_output_0_output                          f32(1x13x5x64) (5)      
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+55     _temporal_refine_conv_Conv_output_0                        56   Conv2D          798784    49408    I: _cepstral_refine_relu_Relu_output_0_output                          f32(1x13x5x64) (5)      
+                                                                                                          S: _temporal_refine_conv_Conv_output_0_scratch0                                                
+                                                                                                          W: _temporal_refine_conv_Conv_output_0_weights                         f32(64x3x1x64) (137)    
+                                                                                                          W: _temporal_refine_conv_Conv_output_0_bias                            f32(64) (134)           
+                                                                                                          O: _temporal_refine_conv_Conv_output_0_output                          f32(1x13x5x64) (135)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+56     _temporal_refine_relu_Relu_output_0                        57   Nonlinearity    4160      0        I: _temporal_refine_conv_Conv_output_0_output                          f32(1x13x5x64) (135)    
+                                                                                                          O: _temporal_refine_relu_Relu_output_0_output                          f32(1x13x5x64) (138)    
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+57     _ReduceMean_output_0                                       58   Reduce          4160      0        I: _temporal_refine_relu_Relu_output_0_output                          f32(1x13x5x64) (138)    
+                                                                                                          O: _ReduceMean_output_0_output                                         f32(1x1x1x64) (0)       
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+58     logits                                                     59   Dense           195       780      I: _ReduceMean_output_0_output                                         f32(1x1x1x64) (0)       
+                                                                                                          W: logits_weights                                                      f32(3x64) (142)         
+                                                                                                          W: logits_bias                                                         f32(3) (140)            
+                                                                                                          O: logits_output                                                       f32(1x3) (141)          
+------ ---------------------------------------------------------- ---- --------------- --------- -------- ---------------------------------------------------------------------- ----------------------- 
+
+
+
+Number of operations per c-layer
+------- ------ ----------------------------------------------- ------------ -------------- 
+c_id    m_id   name (type)                                              #op           type 
+------- ------ ----------------------------------------------- ------------ -------------- 
+0       1      _stem_conv_Conv_output_0 (Conv2D)                    141,136   smul_f32_f32 
+1       2      _stem_relu_Relu_output_0 (Nonlinearity)               15,680     op_f32_f32 
+2       13     _inception1_branch..v_output_0 (Conv2D)               62,724   smul_f32_f32 
+3       14     _inception1_branch..u_output_0 (Nonlinearity)          3,920     op_f32_f32 
+4       15     _inception1_branch..v_output_0 (Conv2D)              141,124   smul_f32_f32 
+5       16     _inception1_branch..u_output_0 (Nonlinearity)          3,920     op_f32_f32 
+6       9      _inception1_branch..v_output_0 (Conv2D)               62,724   smul_f32_f32 
+7       10     _inception1_branch..u_output_0 (Nonlinearity)          3,920     op_f32_f32 
+8       11     _inception1_branch..v_output_0 (Conv2D)              784,008   smul_f32_f32 
+9       12     _inception1_branch..u_output_0 (Nonlinearity)          7,840     op_f32_f32 
+10      5      _inception1_branch..v_output_0 (Conv2D)              125,448   smul_f32_f32 
+11      6      _inception1_branch..u_output_0 (Nonlinearity)          7,840     op_f32_f32 
+12      7      _inception1_branch..v_output_0 (Conv2D)              564,488   smul_f32_f32 
+13      8      _inception1_branch..u_output_0 (Nonlinearity)          7,840     op_f32_f32 
+14      3      _inception1_branch..v_output_0 (Conv2D)               62,724   smul_f32_f32 
+15      4      _inception1_branch..u_output_0 (Nonlinearity)          3,920     op_f32_f32 
+16      17     _inception1_Concat_output_0 (Concat)                       0   smul_f32_f32 
+17      18     _down1_down_conv_Conv_output_0 (Conv2D)            1,296,024   smul_f32_f32 
+18      19     _down1_down_relu_Relu_output_0 (Nonlinearity)          6,000     op_f32_f32 
+19      30     _inception2_branch..v_output_0 (Conv2D)               36,006   smul_f32_f32 
+20      31     _inception2_branch..u_output_0 (Nonlinearity)          1,500     op_f32_f32 
+21      32     _inception2_branch..v_output_0 (Conv2D)               81,006   smul_f32_f32 
+22      33     _inception2_branch..u_output_0 (Nonlinearity)          1,500     op_f32_f32 
+23      26     _inception2_branch..v_output_0 (Conv2D)               36,006   smul_f32_f32 
+24      27     _inception2_branch..u_output_0 (Nonlinearity)          1,500     op_f32_f32 
+25      28     _inception2_branch..v_output_0 (Conv2D)              450,012   smul_f32_f32 
+26      29     _inception2_branch..u_output_0 (Nonlinearity)          3,000     op_f32_f32 
+27      22     _inception2_branch..v_output_0 (Conv2D)               72,012   smul_f32_f32 
+28      23     _inception2_branch..u_output_0 (Nonlinearity)          3,000     op_f32_f32 
+29      24     _inception2_branch..v_output_0 (Conv2D)              324,012   smul_f32_f32 
+30      25     _inception2_branch..u_output_0 (Nonlinearity)          3,000     op_f32_f32 
+31      20     _inception2_branch..v_output_0 (Conv2D)               36,006   smul_f32_f32 
+32      21     _inception2_branch..u_output_0 (Nonlinearity)          1,500     op_f32_f32 
+33      34     _inception2_Concat_output_0 (Concat)                       0   smul_f32_f32 
+34      35     _down2_down_conv_Conv_output_0 (Conv2D)              673,952   smul_f32_f32 
+35      36     _down2_down_relu_Relu_output_0 (Nonlinearity)          2,080     op_f32_f32 
+36      47     _inception3_branch..v_output_0 (Conv2D)               16,648   smul_f32_f32 
+37      48     _inception3_branch..u_output_0 (Nonlinearity)            520     op_f32_f32 
+38      49     _inception3_branch..v_output_0 (Conv2D)               37,448   smul_f32_f32 
+39      50     _inception3_branch..u_output_0 (Nonlinearity)            520     op_f32_f32 
+40      43     _inception3_branch..v_output_0 (Conv2D)               16,648   smul_f32_f32 
+41      44     _inception3_branch..u_output_0 (Nonlinearity)            520     op_f32_f32 
+42      45     _inception3_branch..v_output_0 (Conv2D)              208,016   smul_f32_f32 
+43      46     _inception3_branch..u_output_0 (Nonlinearity)          1,040     op_f32_f32 
+44      39     _inception3_branch..v_output_0 (Conv2D)               33,296   smul_f32_f32 
+45      40     _inception3_branch..u_output_0 (Nonlinearity)          1,040     op_f32_f32 
+46      41     _inception3_branch..v_output_0 (Conv2D)              149,776   smul_f32_f32 
+47      42     _inception3_branch..u_output_0 (Nonlinearity)          1,040     op_f32_f32 
+48      37     _inception3_branch..v_output_0 (Conv2D)               16,648   smul_f32_f32 
+49      38     _inception3_branch..u_output_0 (Nonlinearity)            520     op_f32_f32 
+50      51     _inception3_Concat_output_0 (Concat)                       0   smul_f32_f32 
+51      52     _deep_conv_conv_Conv_output_0 (Conv2D)             4,992,064   smul_f32_f32 
+52      53     _deep_conv_relu_Relu_output_0 (Nonlinearity)           4,160     op_f32_f32 
+53      54     _cepstral_refine_c..v_output_0 (Conv2D)              798,784   smul_f32_f32 
+54      55     _cepstral_refine_r..u_output_0 (Nonlinearity)          4,160     op_f32_f32 
+55      56     _temporal_refine_c..v_output_0 (Conv2D)              798,784   smul_f32_f32 
+56      57     _temporal_refine_r..u_output_0 (Nonlinearity)          4,160     op_f32_f32 
+57      58     _ReduceMean_output_0 (Reduce)                          4,160   smul_f32_f32 
+58      59     logits (Dense)                                           195   smul_f32_f32 
+------- ------ ----------------------------------------------- ------------ -------------- 
+total                                                            12,117,519 
+
+Number of operation types
+---------------- ------------ ----------- 
+operation type              #           % 
+---------------- ------------ ----------- 
+smul_f32_f32       12,021,879       99.2% 
+op_f32_f32             95,640        0.8% 
+
+Complexity report (model)
+------ ------------------------------------------ ------------------------- ------------------------- ------ 
+m_id   name                                       c_macc                    c_rom                     c_id   
+------ ------------------------------------------ ------------------------- ------------------------- ------ 
+59     classifier_weight                          |                  0.0%   |                  0.1%   [58]   
+1      _stem_conv_Conv_output_0                   |                  1.2%   |                  0.1%   [0]    
+2      _stem_relu_Relu_output_0                   |                  0.1%   |                  0.0%   [1]    
+3      _inception1_branch1_conv_Conv_output_0     |                  0.5%   |                  0.1%   [14]   
+4      _inception1_branch1_relu_Relu_output_0     |                  0.0%   |                  0.0%   [15]   
+5      _inception1_branch3_branch3_..v_output_0   |                  1.0%   |                  0.1%   [10]   
+6      _inception1_branch3_branch3_..u_output_0   |                  0.1%   |                  0.0%   [11]   
+7      _inception1_branch3_branch3_..v_output_0   ||                 4.7%   |                  0.4%   [12]   
+8      _inception1_branch3_branch3_..u_output_0   |                  0.1%   |                  0.0%   [13]   
+9      _inception1_branch5_branch5_..v_output_0   |                  0.5%   |                  0.1%   [6]    
+10     _inception1_branch5_branch5_..u_output_0   |                  0.0%   |                  0.0%   [7]    
+11     _inception1_branch5_branch5_..v_output_0   |||                6.5%   |                  0.6%   [8]    
+12     _inception1_branch5_branch5_..u_output_0   |                  0.1%   |                  0.0%   [9]    
+13     _inception1_branch_proj_bran..v_output_0   |                  0.5%   |                  0.1%   [2]    
+14     _inception1_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [3]    
+15     _inception1_branch_proj_bran..v_output_0   |                  1.2%   |                  0.1%   [4]    
+16     _inception1_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [5]    
+17     _inception1_Concat_output_0                |                  0.0%   |                  0.0%   [16]   
+18     _down1_down_conv_Conv_output_0             ||||              10.7%   ||                 4.0%   [17]   
+19     _down1_down_relu_Relu_output_0             |                  0.0%   |                  0.0%   [18]   
+20     _inception2_branch1_conv_Conv_output_0     |                  0.3%   |                  0.1%   [31]   
+21     _inception2_branch1_relu_Relu_output_0     |                  0.0%   |                  0.0%   [32]   
+22     _inception2_branch3_branch3_..v_output_0   |                  0.6%   |                  0.2%   [27]   
+23     _inception2_branch3_branch3_..u_output_0   |                  0.0%   |                  0.0%   [28]   
+24     _inception2_branch3_branch3_..v_output_0   |                  2.7%   |                  1.0%   [29]   
+25     _inception2_branch3_branch3_..u_output_0   |                  0.0%   |                  0.0%   [30]   
+26     _inception2_branch5_branch5_..v_output_0   |                  0.3%   |                  0.1%   [23]   
+27     _inception2_branch5_branch5_..u_output_0   |                  0.0%   |                  0.0%   [24]   
+28     _inception2_branch5_branch5_..v_output_0   ||                 3.7%   |                  1.4%   [25]   
+29     _inception2_branch5_branch5_..u_output_0   |                  0.0%   |                  0.0%   [26]   
+30     _inception2_branch_proj_bran..v_output_0   |                  0.3%   |                  0.1%   [19]   
+31     _inception2_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [20]   
+32     _inception2_branch_proj_bran..v_output_0   |                  0.7%   |                  0.3%   [21]   
+33     _inception2_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [22]   
+34     _inception2_Concat_output_0                |                  0.0%   |                  0.0%   [33]   
+35     _down2_down_conv_Conv_output_0             |||                5.6%   |||                7.9%   [34]   
+36     _down2_down_relu_Relu_output_0             |                  0.0%   |                  0.0%   [35]   
+37     _inception3_branch1_conv_Conv_output_0     |                  0.1%   |                  0.2%   [48]   
+38     _inception3_branch1_relu_Relu_output_0     |                  0.0%   |                  0.0%   [49]   
+39     _inception3_branch3_branch3_..v_output_0   |                  0.3%   |                  0.4%   [44]   
+40     _inception3_branch3_branch3_..u_output_0   |                  0.0%   |                  0.0%   [45]   
+41     _inception3_branch3_branch3_..v_output_0   |                  1.2%   |                  1.8%   [46]   
+42     _inception3_branch3_branch3_..u_output_0   |                  0.0%   |                  0.0%   [47]   
+43     _inception3_branch5_branch5_..v_output_0   |                  0.1%   |                  0.2%   [40]   
+44     _inception3_branch5_branch5_..u_output_0   |                  0.0%   |                  0.0%   [41]   
+45     _inception3_branch5_branch5_..v_output_0   |                  1.7%   |                  2.5%   [42]   
+46     _inception3_branch5_branch5_..u_output_0   |                  0.0%   |                  0.0%   [43]   
+47     _inception3_branch_proj_bran..v_output_0   |                  0.1%   |                  0.2%   [36]   
+48     _inception3_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [37]   
+49     _inception3_branch_proj_bran..v_output_0   |                  0.3%   |                  0.4%   [38]   
+50     _inception3_branch_proj_bran..u_output_0   |                  0.0%   |                  0.0%   [39]   
+51     _inception3_Concat_output_0                |                  0.0%   |                  0.0%   [50]   
+52     _deep_conv_conv_Conv_output_0              ||||||||||||||||  41.2%   ||||||||||||||||  58.7%   [51]   
+53     _deep_conv_relu_Relu_output_0              |                  0.0%   |                  0.0%   [52]   
+54     _cepstral_refine_conv_Conv_output_0        |||                6.6%   |||                9.4%   [53]   
+55     _cepstral_refine_relu_Relu_output_0        |                  0.0%   |                  0.0%   [54]   
+56     _temporal_refine_conv_Conv_output_0        |||                6.6%   |||                9.4%   [55]   
+57     _temporal_refine_relu_Relu_output_0        |                  0.0%   |                  0.0%   [56]   
+58     _ReduceMean_output_0                       |                  0.0%   |                  0.0%   [57]   
+------ ------------------------------------------ ------------------------- ------------------------- ------ 
+macc=12,117,519 weights=524,204 act=236,640 ram_io=0
+ 
+ Requested memory size by section - "stm32h7" target
+ ------------------------------ -------- --------- -------- --------- 
+ module                             text    rodata     data       bss 
+ ------------------------------ -------- --------- -------- --------- 
+ NetworkRuntime1020_CM7_GCC.a     11,344         0        0         0 
+ ser.o                             2,752       492   18,076       556 
+ ser_data.o                           48        16       88         0 
+ lib (toolchain)*                      0         0        0         0 
+ ------------------------------ -------- --------- -------- --------- 
+ RT total**                       14,144       508   18,164       556 
+ ------------------------------ -------- --------- -------- --------- 
+ weights                               0   524,208        0         0 
+ activations                           0         0        0   236,640 
+ io                                    0         0        0         0 
+ ------------------------------ -------- --------- -------- --------- 
+ TOTAL                            14,144   524,716   18,164   237,196 
+ ------------------------------ -------- --------- -------- --------- 
+ *  toolchain objects (libm/libgcc*)
+ ** RT AI runtime objects (kernels+infrastructure)
+  
+  Summary - "stm32h7" target
+  -------------------------------------------------
+               FLASH (ro)     %*   RAM (rw)      % 
+  -------------------------------------------------
+  RT total         32,816   5.9%     18,720   7.3% 
+  -------------------------------------------------
+  TOTAL           557,024           255,360        
+  -------------------------------------------------
+  *  rt/total
+
+
+Generated files (7)
+-------------------------------------------------------------- 
+C:\Users\10350\.stm32cubemx\network_output\ser_data_params.h   
+C:\Users\10350\.stm32cubemx\network_output\ser_data_params.c   
+C:\Users\10350\.stm32cubemx\network_output\ser_data.h          
+C:\Users\10350\.stm32cubemx\network_output\ser_data.c          
+C:\Users\10350\.stm32cubemx\network_output\ser_config.h        
+C:\Users\10350\.stm32cubemx\network_output\ser.h               
+C:\Users\10350\.stm32cubemx\network_output\ser.c               

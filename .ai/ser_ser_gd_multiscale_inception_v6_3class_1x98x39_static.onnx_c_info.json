@@ -1,0 +1,7559 @@
+{
+  "buffers": [
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 174,
+        "start": 171
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1392,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_ReduceMean_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1549,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_cepstral_refine_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 473760,
+      "qmn": {},
+      "shape": [
+        64
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 164,
+        "start": 160
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1384,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_cepstral_refine_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 768,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 162,
+        "start": 159
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1743,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_cepstral_refine_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        1,
+        3,
+        64,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 768
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1546,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_cepstral_refine_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 424608,
+      "qmn": {},
+      "shape": [
+        64,
+        1,
+        3,
+        64
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 49152
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 167,
+        "start": 163
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1386,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_cepstral_refine_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 17408,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1543,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_deep_conv_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 424352,
+      "qmn": {},
+      "shape": [
+        64
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 158,
+        "start": 154
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1380,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_deep_conv_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 4800,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 156,
+        "start": 153
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1736,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_deep_conv_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        5,
+        5,
+        48,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 4800
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1540,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_deep_conv_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 117152,
+      "qmn": {},
+      "shape": [
+        64,
+        5,
+        5,
+        48
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 307200
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 161,
+        "start": 157
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1382,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_deep_conv_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 21440,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1447,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_down1_down_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 28896,
+      "qmn": {},
+      "shape": [
+        24
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 96
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 58,
+        "start": 54
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1312,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down1_down_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        24
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 24000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 56,
+        "start": 53
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1624,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down1_down_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        24,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 864
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1444,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_down1_down_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 8160,
+      "qmn": {},
+      "shape": [
+        24,
+        3,
+        3,
+        24
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 20736
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 94,
+        "start": 57
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1314,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down1_down_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 24864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        24
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 24000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1495,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_down2_down_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 87264,
+      "qmn": {},
+      "shape": [
+        32
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 128
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 108,
+        "start": 104
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1346,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down2_down_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 1296,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        32
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 8320
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 106,
+        "start": 103
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1680,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down2_down_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        36,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 1296
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1492,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_down2_down_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 45792,
+      "qmn": {},
+      "shape": [
+        32,
+        3,
+        3,
+        36
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 41472
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 144,
+        "start": 107
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1348,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_down2_down_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 9616,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        32
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 8320
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 55,
+        "start": 48
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1310,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_Concat_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 142560,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        24
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 94080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1441,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 8144,
+      "qmn": {},
+      "shape": [
+        4
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 16
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 47,
+        "start": 43
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1306,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 142848,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 45,
+        "start": 42
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1617,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 142784,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        16,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1438,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 7888,
+      "qmn": {},
+      "shape": [
+        4,
+        1,
+        1,
+        16
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 49,
+        "start": 46
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1308,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 95520,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1429,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch3_branch3_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 5520,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 35,
+        "start": 32
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1298,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 1376,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 33,
+        "start": 31
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1603,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 32736,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        16,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1426,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch3_branch3_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 5008,
+      "qmn": {},
+      "shape": [
+        8,
+        1,
+        1,
+        16
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 512
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 38,
+        "start": 34
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1300,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 1376,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1435,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch3_branch3_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 7856,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 41,
+        "start": 37
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1302,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 39,
+        "start": 36
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1610,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 142560,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        8,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 288
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1432,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch3_branch3_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 5552,
+      "qmn": {},
+      "shape": [
+        8,
+        3,
+        3,
+        8
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 2304
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 50,
+        "start": 40
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1304,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch3_branch3_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1417,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch5_branch5_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 1760,
+      "qmn": {},
+      "shape": [
+        4
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 16
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 24,
+        "start": 21
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1290,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 111200,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 22,
+        "start": 20
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1589,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 32736,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        16,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1414,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch5_branch5_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 1504,
+      "qmn": {},
+      "shape": [
+        4,
+        1,
+        1,
+        16
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 27,
+        "start": 23
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1292,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 111200,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1423,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch5_branch5_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 4976,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 30,
+        "start": 26
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1294,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 1440,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 28,
+        "start": 25
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1596,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 126880,
+      "qmn": {},
+      "shape": [
+        5,
+        5,
+        4,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 400
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1420,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch5_branch5_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 1776,
+      "qmn": {},
+      "shape": [
+        8,
+        5,
+        5,
+        4
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 3200
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 51,
+        "start": 29
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1296,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch5_branch5_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 111200,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 31360
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1405,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch_proj_branch_proj_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 896,
+      "qmn": {},
+      "shape": [
+        4
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 16
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 13,
+        "start": 10
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1282,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 111200,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 11,
+        "start": 9
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1575,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 48416,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        16,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1402,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch_proj_branch_proj_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 640,
+      "qmn": {},
+      "shape": [
+        4,
+        1,
+        1,
+        16
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 16,
+        "start": 12
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1284,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 111200,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1411,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch_proj_branch_proj_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 1488,
+      "qmn": {},
+      "shape": [
+        4
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 16
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 19,
+        "start": 15
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1286,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 32800,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 17,
+        "start": 14
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1582,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 126880,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        4,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 144
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1408,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception1_branch_proj_branch_proj_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 912,
+      "qmn": {},
+      "shape": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 52,
+        "start": 18
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1288,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception1_branch_proj_branch_proj_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 32800,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        4
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 15680
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 105,
+        "start": 98
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1344,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_Concat_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 72864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        36
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 36000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1489,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 45768,
+      "qmn": {},
+      "shape": [
+        6
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 24
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 97,
+        "start": 93
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1340,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 18096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 95,
+        "start": 92
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1673,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 18000,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        24,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 96
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1486,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 45192,
+      "qmn": {},
+      "shape": [
+        6,
+        1,
+        1,
+        24
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 99,
+        "start": 96
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1342,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 24096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1477,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch3_branch3_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 39912,
+      "qmn": {},
+      "shape": [
+        12
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 48
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 85,
+        "start": 82
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1332,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 48864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 83,
+        "start": 81
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1659,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 18000,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        24,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 96
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1474,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch3_branch3_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 38760,
+      "qmn": {},
+      "shape": [
+        12,
+        1,
+        1,
+        24
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 1152
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 88,
+        "start": 84
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1334,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 60864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1483,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch3_branch3_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 45144,
+      "qmn": {},
+      "shape": [
+        12
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 48
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 91,
+        "start": 87
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1336,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 48864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 89,
+        "start": 86
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1666,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 18000,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        12,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 432
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1480,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch3_branch3_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 39960,
+      "qmn": {},
+      "shape": [
+        12,
+        3,
+        3,
+        12
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 5184
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 100,
+        "start": 90
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1338,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch3_branch3_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 60864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1465,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch5_branch5_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 31488,
+      "qmn": {},
+      "shape": [
+        6
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 24
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 74,
+        "start": 71
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1324,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 6096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 72,
+        "start": 70
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1645,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 6000,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        24,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 96
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1462,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch5_branch5_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 30912,
+      "qmn": {},
+      "shape": [
+        6,
+        1,
+        1,
+        24
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 77,
+        "start": 73
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1326,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 12096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1471,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch5_branch5_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 38712,
+      "qmn": {},
+      "shape": [
+        12
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 48
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 80,
+        "start": 76
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1328,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 48864,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 78,
+        "start": 75
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1652,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 6000,
+      "qmn": {},
+      "shape": [
+        5,
+        5,
+        6,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 600
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1468,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch5_branch5_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 31512,
+      "qmn": {},
+      "shape": [
+        12,
+        5,
+        5,
+        6
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 7200
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 101,
+        "start": 79
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1330,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch5_branch5_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 6000,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        12
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1453,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch_proj_branch_proj_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 29568,
+      "qmn": {},
+      "shape": [
+        6
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 24
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 63,
+        "start": 60
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1316,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 96,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 61,
+        "start": 59
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1631,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        24,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 96
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1450,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch_proj_branch_proj_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 28992,
+      "qmn": {},
+      "shape": [
+        6,
+        1,
+        1,
+        24
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 66,
+        "start": 62
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1318,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 6096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1459,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch_proj_branch_proj_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 30888,
+      "qmn": {},
+      "shape": [
+        6
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 24
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 69,
+        "start": 65
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1320,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 12096,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 67,
+        "start": 64
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1638,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        6,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 216
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1456,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception2_branch_proj_branch_proj_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 29592,
+      "qmn": {},
+      "shape": [
+        6,
+        3,
+        3,
+        6
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 1296
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 102,
+        "start": 68
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1322,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception2_branch_proj_branch_proj_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        25,
+        10,
+        6
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 6000
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 155,
+        "start": 148
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1378,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_Concat_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 26256,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        48
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 12480
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1537,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 117120,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 147,
+        "start": 143
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1374,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 6368,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 145,
+        "start": 142
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1729,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 6240,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        32,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 128
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1534,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 116096,
+      "qmn": {},
+      "shape": [
+        8,
+        1,
+        1,
+        32
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 1024
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 149,
+        "start": 146
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1376,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 8448,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1525,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch3_branch3_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 106752,
+      "qmn": {},
+      "shape": [
+        16
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 135,
+        "start": 132
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1366,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 17936,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 133,
+        "start": 131
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1715,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 6240,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        32,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 128
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1522,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch3_branch3_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 104704,
+      "qmn": {},
+      "shape": [
+        16,
+        1,
+        1,
+        32
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 2048
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 138,
+        "start": 134
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1368,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 22096,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1531,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch3_branch3_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 116032,
+      "qmn": {},
+      "shape": [
+        16
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 141,
+        "start": 137
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1370,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 17936,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 139,
+        "start": 136
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1722,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 6240,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        16,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1528,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch3_branch3_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 106816,
+      "qmn": {},
+      "shape": [
+        16,
+        3,
+        3,
+        16
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 9216
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 150,
+        "start": 140
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1372,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch3_branch3_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 22096,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1513,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch5_branch5_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 91808,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 124,
+        "start": 121
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1358,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 2208,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 122,
+        "start": 120
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1701,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 2080,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        32,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 128
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1510,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch5_branch5_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 90784,
+      "qmn": {},
+      "shape": [
+        8,
+        1,
+        1,
+        32
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 1024
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 127,
+        "start": 123
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1360,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 4288,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1519,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch5_branch5_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 104640,
+      "qmn": {},
+      "shape": [
+        16
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 130,
+        "start": 126
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1362,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 17936,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 128,
+        "start": 125
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1708,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 2080,
+      "qmn": {},
+      "shape": [
+        5,
+        5,
+        8,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 800
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1516,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch5_branch5_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 91840,
+      "qmn": {},
+      "shape": [
+        16,
+        5,
+        5,
+        8
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 12800
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 151,
+        "start": 129
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1364,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch5_branch5_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 2080,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 4160
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1501,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch_proj_branch_proj_0_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 88416,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 113,
+        "start": 110
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1350,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_0_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 128,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 111,
+        "start": 109
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1687,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_0_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        1,
+        1,
+        32,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 128
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1498,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch_proj_branch_proj_0_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 87392,
+      "qmn": {},
+      "shape": [
+        8,
+        1,
+        1,
+        32
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 1024
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 116,
+        "start": 112
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1352,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_0_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 2208,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1507,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch_proj_branch_proj_1_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 90752,
+      "qmn": {},
+      "shape": [
+        8
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 32
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 119,
+        "start": 115
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1354,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_1_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 4288,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 117,
+        "start": 114
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1694,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_1_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        8,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 288
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1504,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_inception3_branch_proj_branch_proj_1_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 88448,
+      "qmn": {},
+      "shape": [
+        8,
+        3,
+        3,
+        8
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 2304
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 152,
+        "start": 118
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1356,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_inception3_branch_proj_branch_proj_1_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        8
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 2080
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1399,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_stem_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 576,
+      "qmn": {},
+      "shape": [
+        16
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 64
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 8,
+        "start": 4
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1278,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_stem_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 48480,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 62720
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 6,
+        "start": 3
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1568,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_stem_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 113732,
+      "qmn": {},
+      "shape": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 36
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1396,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_stem_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        16,
+        3,
+        3,
+        1
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 576
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 44,
+        "start": 7
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1280,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_stem_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 48480,
+      "qmn": {},
+      "shape": [
+        49,
+        20,
+        16
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 62720
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1555,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_temporal_refine_conv_Conv_output_0_bias_array",
+      "nbits": 32,
+      "offset_start": 523168,
+      "qmn": {},
+      "shape": [
+        64
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 256
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 170,
+        "start": 166
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1388,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_temporal_refine_conv_Conv_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 768,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 168,
+        "start": 165
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS|STAI_FLAG_SCRATCHS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1750,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_temporal_refine_conv_Conv_output_0_scratch0_array",
+      "nbits": 32,
+      "offset_start": 0,
+      "qmn": {},
+      "shape": [
+        3,
+        1,
+        64,
+        1
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 768
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1552,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "_temporal_refine_conv_Conv_output_0_weights_array",
+      "nbits": 32,
+      "offset_start": 474016,
+      "qmn": {},
+      "shape": [
+        64,
+        3,
+        1,
+        64
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W",
+        "CH_IN"
+      ],
+      "size_bytes": 49152
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": false,
+      "channel_last": true,
+      "epochs": {
+        "end": 172,
+        "start": 169
+      },
+      "flags": "STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1390,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "_temporal_refine_relu_Relu_output_0_output_array",
+      "nbits": 32,
+      "offset_start": 17408,
+      "qmn": {},
+      "shape": [
+        13,
+        5,
+        64
+      ],
+      "shape_map": [
+        "H",
+        "W",
+        "CH"
+      ],
+      "size_bytes": 16640
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": false,
+      "epochs": {
+        "end": 5,
+        "start": 2
+      },
+      "flags": "STAI_FLAG_CHANNEL_FIRST|STAI_FLAG_INPUTS|STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1276,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "input_output_array",
+      "nbits": 32,
+      "offset_start": 98444,
+      "qmn": {},
+      "shape": [
+        98,
+        39,
+        1
+      ],
+      "shape_map": [
+        "CH",
+        "H",
+        "W"
+      ],
+      "size_bytes": 15288
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1561,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "logits_bias_array",
+      "nbits": 32,
+      "offset_start": 524192,
+      "qmn": {},
+      "shape": [
+        3
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 12
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 175,
+        "start": 173
+      },
+      "flags": "STAI_FLAG_OUTPUTS|STAI_FLAG_PREALLOCATED|STAI_FLAG_ACTIVATIONS",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1394,
+      "intq": {},
+      "is_param": false,
+      "mpool_id": 0,
+      "name": "logits_output_array",
+      "nbits": 32,
+      "offset_start": 256,
+      "qmn": {},
+      "shape": [
+        3
+      ],
+      "shape_map": [
+        "CH"
+      ],
+      "size_bytes": 12
+    },
+    {
+      "alignment": 4,
+      "batch": 0,
+      "channel_first": true,
+      "channel_last": true,
+      "epochs": {
+        "end": 1,
+        "start": 0
+      },
+      "flags": "STAI_FLAG_WEIGHTS|STAI_FLAG_CONST|STAI_FLAG_PREALLOCATED",
+      "format": "STAI_FORMAT_FLOAT",
+      "id": 1558,
+      "intq": {},
+      "is_param": true,
+      "mpool_id": 1,
+      "name": "logits_weights_array",
+      "nbits": 32,
+      "offset_start": 523424,
+      "qmn": {},
+      "shape": [
+        3,
+        64
+      ],
+      "shape_map": [
+        "CH",
+        "CH_IN"
+      ],
+      "size_bytes": 768
+    }
+  ],
+  "environment": {
+    "generated_model": {
+      "generated_time": "2026-06-24T17:03:48+0800",
+      "model_files": [
+        {
+          "name": "ser_data_params.h",
+          "signature": "0x6327d1c99cb38dab3668a0ffc8a25e1a"
+        },
+        {
+          "name": "ser_data_params.c",
+          "signature": "0xc4004cf2e62ba23632a50d2ba9e03d76"
+        },
+        {
+          "name": "ser_data.h",
+          "signature": "0xe5eb4a8ba723a3f3c22a24dfd7149a56"
+        },
+        {
+          "name": "ser_data.c",
+          "signature": "0x9b49cd2da1106be023a9e4b396fa5ed7"
+        },
+        {
+          "name": "ser_config.h",
+          "signature": "0xb201475dee54ff91aa93d4bdfbde9f08"
+        },
+        {
+          "name": "ser.h",
+          "signature": "0x87e2e2d31defa83ef4290f455da7d7d4"
+        },
+        {
+          "name": "ser.c",
+          "signature": "0x722fab1a31165d07da7cb0a0b718095b"
+        }
+      ],
+      "name": "ser"
+    },
+    "network_signature": "0x2583508af91be17e",
+    "test_name": "",
+    "tools": [
+      {
+        "arguments": "generate --target stm32h7 --name ser -m D:/pytorchproject/outputs_itcn_ser_gd_multiscale_v6_casia_noise_3class/ser_gd_multiscale_inception_v6_3class_1x98x39_static.onnx --compression none --verbosity 1 --workspace C:/Users/10350/AppData/Local/Temp/mxAI_workspace1911668951370010075315060446013334 --output C:/Users/10350/.stm32cubemx/network_output",
+        "environment": [
+          "STATS_TYPE=X-CUBE-AI"
+        ],
+        "input_model": {
+          "model_files": [
+            {
+              "name": "ser_gd_multiscale_inception_v6_3class_1x98x39_static.onnx",
+              "signature": "0xbe496c305b97c1a4ea5f7bd2d2af372f"
+            }
+          ],
+          "n_params": 131051,
+          "name": "ser_gd_multiscale_inception_v6_3class_1x98x39_static",
+          "size": 524204,
+          "type": "onnx"
+        },
+        "name": "ST.EdgeAI.Core",
+        "version": "2.2.0-20266 2adc00962"
+      }
+    ]
+  },
+  "graphs": [
+    {
+      "edges": [
+        {
+          "buffer": 1278,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 85,
+            "port": 0
+          },
+          "id": 0,
+          "name": "n84-p0_n85-p0",
+          "start": {
+            "node_id": 84,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1280,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 98,
+            "port": 0
+          },
+          "id": 1,
+          "name": "n85-p0_n98-p0",
+          "start": {
+            "node_id": 85,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1280,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 94,
+            "port": 0
+          },
+          "id": 2,
+          "name": "n85-p0_n94-p0",
+          "start": {
+            "node_id": 85,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1280,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 90,
+            "port": 0
+          },
+          "id": 3,
+          "name": "n85-p0_n90-p0",
+          "start": {
+            "node_id": 85,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1280,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 86,
+            "port": 0
+          },
+          "id": 4,
+          "name": "n85-p0_n86-p0",
+          "start": {
+            "node_id": 85,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1282,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 87,
+            "port": 0
+          },
+          "id": 5,
+          "name": "n86-p0_n87-p0",
+          "start": {
+            "node_id": 86,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1284,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 88,
+            "port": 0
+          },
+          "id": 6,
+          "name": "n87-p0_n88-p0",
+          "start": {
+            "node_id": 87,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1286,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 89,
+            "port": 0
+          },
+          "id": 7,
+          "name": "n88-p0_n89-p0",
+          "start": {
+            "node_id": 88,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1288,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 100,
+            "port": 3
+          },
+          "id": 8,
+          "name": "n89-p0_n100-p3",
+          "start": {
+            "node_id": 89,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1290,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 91,
+            "port": 0
+          },
+          "id": 9,
+          "name": "n90-p0_n91-p0",
+          "start": {
+            "node_id": 90,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1292,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 92,
+            "port": 0
+          },
+          "id": 10,
+          "name": "n91-p0_n92-p0",
+          "start": {
+            "node_id": 91,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1294,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 93,
+            "port": 0
+          },
+          "id": 11,
+          "name": "n92-p0_n93-p0",
+          "start": {
+            "node_id": 92,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1296,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 100,
+            "port": 2
+          },
+          "id": 12,
+          "name": "n93-p0_n100-p2",
+          "start": {
+            "node_id": 93,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1298,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 95,
+            "port": 0
+          },
+          "id": 13,
+          "name": "n94-p0_n95-p0",
+          "start": {
+            "node_id": 94,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1300,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 96,
+            "port": 0
+          },
+          "id": 14,
+          "name": "n95-p0_n96-p0",
+          "start": {
+            "node_id": 95,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1302,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 97,
+            "port": 0
+          },
+          "id": 15,
+          "name": "n96-p0_n97-p0",
+          "start": {
+            "node_id": 96,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1304,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 100,
+            "port": 1
+          },
+          "id": 16,
+          "name": "n97-p0_n100-p1",
+          "start": {
+            "node_id": 97,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1306,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 99,
+            "port": 0
+          },
+          "id": 17,
+          "name": "n98-p0_n99-p0",
+          "start": {
+            "node_id": 98,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1308,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 100,
+            "port": 0
+          },
+          "id": 18,
+          "name": "n99-p0_n100-p0",
+          "start": {
+            "node_id": 99,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1310,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 101,
+            "port": 0
+          },
+          "id": 19,
+          "name": "n100-p0_n101-p0",
+          "start": {
+            "node_id": 100,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1312,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 102,
+            "port": 0
+          },
+          "id": 20,
+          "name": "n101-p0_n102-p0",
+          "start": {
+            "node_id": 101,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1314,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 115,
+            "port": 0
+          },
+          "id": 21,
+          "name": "n102-p0_n115-p0",
+          "start": {
+            "node_id": 102,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1314,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 111,
+            "port": 0
+          },
+          "id": 22,
+          "name": "n102-p0_n111-p0",
+          "start": {
+            "node_id": 102,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1314,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 107,
+            "port": 0
+          },
+          "id": 23,
+          "name": "n102-p0_n107-p0",
+          "start": {
+            "node_id": 102,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1314,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 103,
+            "port": 0
+          },
+          "id": 24,
+          "name": "n102-p0_n103-p0",
+          "start": {
+            "node_id": 102,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1316,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 104,
+            "port": 0
+          },
+          "id": 25,
+          "name": "n103-p0_n104-p0",
+          "start": {
+            "node_id": 103,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1318,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 105,
+            "port": 0
+          },
+          "id": 26,
+          "name": "n104-p0_n105-p0",
+          "start": {
+            "node_id": 104,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1320,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 106,
+            "port": 0
+          },
+          "id": 27,
+          "name": "n105-p0_n106-p0",
+          "start": {
+            "node_id": 105,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1322,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 117,
+            "port": 3
+          },
+          "id": 28,
+          "name": "n106-p0_n117-p3",
+          "start": {
+            "node_id": 106,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1324,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 108,
+            "port": 0
+          },
+          "id": 29,
+          "name": "n107-p0_n108-p0",
+          "start": {
+            "node_id": 107,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1326,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 109,
+            "port": 0
+          },
+          "id": 30,
+          "name": "n108-p0_n109-p0",
+          "start": {
+            "node_id": 108,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1328,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 110,
+            "port": 0
+          },
+          "id": 31,
+          "name": "n109-p0_n110-p0",
+          "start": {
+            "node_id": 109,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1330,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 117,
+            "port": 2
+          },
+          "id": 32,
+          "name": "n110-p0_n117-p2",
+          "start": {
+            "node_id": 110,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1332,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 112,
+            "port": 0
+          },
+          "id": 33,
+          "name": "n111-p0_n112-p0",
+          "start": {
+            "node_id": 111,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1334,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 113,
+            "port": 0
+          },
+          "id": 34,
+          "name": "n112-p0_n113-p0",
+          "start": {
+            "node_id": 112,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1336,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 114,
+            "port": 0
+          },
+          "id": 35,
+          "name": "n113-p0_n114-p0",
+          "start": {
+            "node_id": 113,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1338,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 117,
+            "port": 1
+          },
+          "id": 36,
+          "name": "n114-p0_n117-p1",
+          "start": {
+            "node_id": 114,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1340,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 116,
+            "port": 0
+          },
+          "id": 37,
+          "name": "n115-p0_n116-p0",
+          "start": {
+            "node_id": 115,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1342,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 117,
+            "port": 0
+          },
+          "id": 38,
+          "name": "n116-p0_n117-p0",
+          "start": {
+            "node_id": 116,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1344,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 118,
+            "port": 0
+          },
+          "id": 39,
+          "name": "n117-p0_n118-p0",
+          "start": {
+            "node_id": 117,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1346,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 119,
+            "port": 0
+          },
+          "id": 40,
+          "name": "n118-p0_n119-p0",
+          "start": {
+            "node_id": 118,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1348,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 132,
+            "port": 0
+          },
+          "id": 41,
+          "name": "n119-p0_n132-p0",
+          "start": {
+            "node_id": 119,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1348,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 128,
+            "port": 0
+          },
+          "id": 42,
+          "name": "n119-p0_n128-p0",
+          "start": {
+            "node_id": 119,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1348,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 124,
+            "port": 0
+          },
+          "id": 43,
+          "name": "n119-p0_n124-p0",
+          "start": {
+            "node_id": 119,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1348,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 120,
+            "port": 0
+          },
+          "id": 44,
+          "name": "n119-p0_n120-p0",
+          "start": {
+            "node_id": 119,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1350,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 121,
+            "port": 0
+          },
+          "id": 45,
+          "name": "n120-p0_n121-p0",
+          "start": {
+            "node_id": 120,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1352,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 122,
+            "port": 0
+          },
+          "id": 46,
+          "name": "n121-p0_n122-p0",
+          "start": {
+            "node_id": 121,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1354,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 123,
+            "port": 0
+          },
+          "id": 47,
+          "name": "n122-p0_n123-p0",
+          "start": {
+            "node_id": 122,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1356,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 134,
+            "port": 3
+          },
+          "id": 48,
+          "name": "n123-p0_n134-p3",
+          "start": {
+            "node_id": 123,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1358,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 125,
+            "port": 0
+          },
+          "id": 49,
+          "name": "n124-p0_n125-p0",
+          "start": {
+            "node_id": 124,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1360,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 126,
+            "port": 0
+          },
+          "id": 50,
+          "name": "n125-p0_n126-p0",
+          "start": {
+            "node_id": 125,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1362,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 127,
+            "port": 0
+          },
+          "id": 51,
+          "name": "n126-p0_n127-p0",
+          "start": {
+            "node_id": 126,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1364,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 134,
+            "port": 2
+          },
+          "id": 52,
+          "name": "n127-p0_n134-p2",
+          "start": {
+            "node_id": 127,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1366,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 129,
+            "port": 0
+          },
+          "id": 53,
+          "name": "n128-p0_n129-p0",
+          "start": {
+            "node_id": 128,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1368,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 130,
+            "port": 0
+          },
+          "id": 54,
+          "name": "n129-p0_n130-p0",
+          "start": {
+            "node_id": 129,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1370,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 131,
+            "port": 0
+          },
+          "id": 55,
+          "name": "n130-p0_n131-p0",
+          "start": {
+            "node_id": 130,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1372,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 134,
+            "port": 1
+          },
+          "id": 56,
+          "name": "n131-p0_n134-p1",
+          "start": {
+            "node_id": 131,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1374,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 133,
+            "port": 0
+          },
+          "id": 57,
+          "name": "n132-p0_n133-p0",
+          "start": {
+            "node_id": 132,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1376,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 134,
+            "port": 0
+          },
+          "id": 58,
+          "name": "n133-p0_n134-p0",
+          "start": {
+            "node_id": 133,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1378,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 135,
+            "port": 0
+          },
+          "id": 59,
+          "name": "n134-p0_n135-p0",
+          "start": {
+            "node_id": 134,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1380,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 136,
+            "port": 0
+          },
+          "id": 60,
+          "name": "n135-p0_n136-p0",
+          "start": {
+            "node_id": 135,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1382,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 137,
+            "port": 0
+          },
+          "id": 61,
+          "name": "n136-p0_n137-p0",
+          "start": {
+            "node_id": 136,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1384,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 138,
+            "port": 0
+          },
+          "id": 62,
+          "name": "n137-p0_n138-p0",
+          "start": {
+            "node_id": 137,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1386,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 139,
+            "port": 0
+          },
+          "id": 63,
+          "name": "n138-p0_n139-p0",
+          "start": {
+            "node_id": 138,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1388,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 140,
+            "port": 0
+          },
+          "id": 64,
+          "name": "n139-p0_n140-p0",
+          "start": {
+            "node_id": 139,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1390,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 141,
+            "port": 0
+          },
+          "id": 65,
+          "name": "n140-p0_n141-p0",
+          "start": {
+            "node_id": 140,
+            "port": 0
+          }
+        },
+        {
+          "buffer": 1392,
+          "edge_kind": "EDGE_MEMORY",
+          "end": {
+            "node_id": 142,
+            "port": 0
+          },
+          "id": 66,
+          "name": "n141-p0_n142-p0",
+          "start": {
+            "node_id": 141,
+            "port": 0
+          }
+        }
+      ],
+      "id": 0,
+      "inputs": [
+        1276
+      ],
+      "name": "ser_gd_multiscale_inception_v6_3class_1x98x39_static",
+      "nodes": [
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "16",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(2, 2)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 84,
+          "inputs": [
+            1276,
+            1396,
+            1399
+          ],
+          "macc": 141136,
+          "mapping": "NODE_SW",
+          "name": "_stem_conv_Conv_output_0",
+          "original_nodes": [
+            "1"
+          ],
+          "outputs": [
+            1278
+          ],
+          "scratchs": [
+            1568
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 85,
+          "inputs": [
+            1278
+          ],
+          "macc": 15680,
+          "mapping": "NODE_SW",
+          "name": "_stem_relu_Relu_output_0",
+          "original_nodes": [
+            "2"
+          ],
+          "outputs": [
+            1280
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "4",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 86,
+          "inputs": [
+            1280,
+            1402,
+            1405
+          ],
+          "macc": 62724,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch_proj_branch_proj_0_conv_Conv_output_0",
+          "original_nodes": [
+            "13"
+          ],
+          "outputs": [
+            1282
+          ],
+          "scratchs": [
+            1575
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 87,
+          "inputs": [
+            1282
+          ],
+          "macc": 3920,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch_proj_branch_proj_0_relu_Relu_output_0",
+          "original_nodes": [
+            "14"
+          ],
+          "outputs": [
+            1284
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "4",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 88,
+          "inputs": [
+            1284,
+            1408,
+            1411
+          ],
+          "macc": 141124,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch_proj_branch_proj_1_conv_Conv_output_0",
+          "original_nodes": [
+            "15"
+          ],
+          "outputs": [
+            1286
+          ],
+          "scratchs": [
+            1582
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 89,
+          "inputs": [
+            1286
+          ],
+          "macc": 3920,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch_proj_branch_proj_1_relu_Relu_output_0",
+          "original_nodes": [
+            "16"
+          ],
+          "outputs": [
+            1288
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "4",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 90,
+          "inputs": [
+            1280,
+            1414,
+            1417
+          ],
+          "macc": 62724,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch5_branch5_0_conv_Conv_output_0",
+          "original_nodes": [
+            "9"
+          ],
+          "outputs": [
+            1290
+          ],
+          "scratchs": [
+            1589
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 91,
+          "inputs": [
+            1290
+          ],
+          "macc": 3920,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch5_branch5_0_relu_Relu_output_0",
+          "original_nodes": [
+            "10"
+          ],
+          "outputs": [
+            1292
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(5, 5)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(2, 2, 2, 2)",
+            "pad": "{H: (2, 2), W: (2, 2)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 92,
+          "inputs": [
+            1292,
+            1420,
+            1423
+          ],
+          "macc": 784008,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch5_branch5_1_conv_Conv_output_0",
+          "original_nodes": [
+            "11"
+          ],
+          "outputs": [
+            1294
+          ],
+          "scratchs": [
+            1596
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 93,
+          "inputs": [
+            1294
+          ],
+          "macc": 7840,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch5_branch5_1_relu_Relu_output_0",
+          "original_nodes": [
+            "12"
+          ],
+          "outputs": [
+            1296
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 94,
+          "inputs": [
+            1280,
+            1426,
+            1429
+          ],
+          "macc": 125448,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch3_branch3_0_conv_Conv_output_0",
+          "original_nodes": [
+            "5"
+          ],
+          "outputs": [
+            1298
+          ],
+          "scratchs": [
+            1603
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 95,
+          "inputs": [
+            1298
+          ],
+          "macc": 7840,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch3_branch3_0_relu_Relu_output_0",
+          "original_nodes": [
+            "6"
+          ],
+          "outputs": [
+            1300
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 96,
+          "inputs": [
+            1300,
+            1432,
+            1435
+          ],
+          "macc": 564488,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch3_branch3_1_conv_Conv_output_0",
+          "original_nodes": [
+            "7"
+          ],
+          "outputs": [
+            1302
+          ],
+          "scratchs": [
+            1610
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 97,
+          "inputs": [
+            1302
+          ],
+          "macc": 7840,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch3_branch3_1_relu_Relu_output_0",
+          "original_nodes": [
+            "8"
+          ],
+          "outputs": [
+            1304
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "4",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 98,
+          "inputs": [
+            1280,
+            1438,
+            1441
+          ],
+          "macc": 62724,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch1_conv_Conv_output_0",
+          "original_nodes": [
+            "3"
+          ],
+          "outputs": [
+            1306
+          ],
+          "scratchs": [
+            1617
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 99,
+          "inputs": [
+            1306
+          ],
+          "macc": 3920,
+          "mapping": "NODE_SW",
+          "name": "_inception1_branch1_relu_Relu_output_0",
+          "original_nodes": [
+            "4"
+          ],
+          "outputs": [
+            1308
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "axis": "CH",
+            "c_axis": "CH",
+            "orig_axis": "1"
+          },
+          "description": "Concat",
+          "id": 100,
+          "inputs": [
+            1308,
+            1304,
+            1296,
+            1288
+          ],
+          "macc": 0,
+          "mapping": "NODE_SW",
+          "name": "_inception1_Concat_output_0",
+          "original_nodes": [
+            "17"
+          ],
+          "outputs": [
+            1310
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_concat"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "24",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(2, 2)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 101,
+          "inputs": [
+            1310,
+            1444,
+            1447
+          ],
+          "macc": 1296024,
+          "mapping": "NODE_SW",
+          "name": "_down1_down_conv_Conv_output_0",
+          "original_nodes": [
+            "18"
+          ],
+          "outputs": [
+            1312
+          ],
+          "scratchs": [
+            1624
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 102,
+          "inputs": [
+            1312
+          ],
+          "macc": 6000,
+          "mapping": "NODE_SW",
+          "name": "_down1_down_relu_Relu_output_0",
+          "original_nodes": [
+            "19"
+          ],
+          "outputs": [
+            1314
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "6",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 103,
+          "inputs": [
+            1314,
+            1450,
+            1453
+          ],
+          "macc": 36006,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch_proj_branch_proj_0_conv_Conv_output_0",
+          "original_nodes": [
+            "30"
+          ],
+          "outputs": [
+            1316
+          ],
+          "scratchs": [
+            1631
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 104,
+          "inputs": [
+            1316
+          ],
+          "macc": 1500,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch_proj_branch_proj_0_relu_Relu_output_0",
+          "original_nodes": [
+            "31"
+          ],
+          "outputs": [
+            1318
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "6",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 105,
+          "inputs": [
+            1318,
+            1456,
+            1459
+          ],
+          "macc": 81006,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch_proj_branch_proj_1_conv_Conv_output_0",
+          "original_nodes": [
+            "32"
+          ],
+          "outputs": [
+            1320
+          ],
+          "scratchs": [
+            1638
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 106,
+          "inputs": [
+            1320
+          ],
+          "macc": 1500,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch_proj_branch_proj_1_relu_Relu_output_0",
+          "original_nodes": [
+            "33"
+          ],
+          "outputs": [
+            1322
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "6",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 107,
+          "inputs": [
+            1314,
+            1462,
+            1465
+          ],
+          "macc": 36006,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch5_branch5_0_conv_Conv_output_0",
+          "original_nodes": [
+            "26"
+          ],
+          "outputs": [
+            1324
+          ],
+          "scratchs": [
+            1645
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 108,
+          "inputs": [
+            1324
+          ],
+          "macc": 1500,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch5_branch5_0_relu_Relu_output_0",
+          "original_nodes": [
+            "27"
+          ],
+          "outputs": [
+            1326
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(5, 5)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "12",
+            "orig_num_filters": "None",
+            "orig_pad": "(2, 2, 2, 2)",
+            "pad": "{H: (2, 2), W: (2, 2)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 109,
+          "inputs": [
+            1326,
+            1468,
+            1471
+          ],
+          "macc": 450012,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch5_branch5_1_conv_Conv_output_0",
+          "original_nodes": [
+            "28"
+          ],
+          "outputs": [
+            1328
+          ],
+          "scratchs": [
+            1652
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 110,
+          "inputs": [
+            1328
+          ],
+          "macc": 3000,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch5_branch5_1_relu_Relu_output_0",
+          "original_nodes": [
+            "29"
+          ],
+          "outputs": [
+            1330
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "12",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 111,
+          "inputs": [
+            1314,
+            1474,
+            1477
+          ],
+          "macc": 72012,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch3_branch3_0_conv_Conv_output_0",
+          "original_nodes": [
+            "22"
+          ],
+          "outputs": [
+            1332
+          ],
+          "scratchs": [
+            1659
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 112,
+          "inputs": [
+            1332
+          ],
+          "macc": 3000,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch3_branch3_0_relu_Relu_output_0",
+          "original_nodes": [
+            "23"
+          ],
+          "outputs": [
+            1334
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "12",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 113,
+          "inputs": [
+            1334,
+            1480,
+            1483
+          ],
+          "macc": 324012,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch3_branch3_1_conv_Conv_output_0",
+          "original_nodes": [
+            "24"
+          ],
+          "outputs": [
+            1336
+          ],
+          "scratchs": [
+            1666
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 114,
+          "inputs": [
+            1336
+          ],
+          "macc": 3000,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch3_branch3_1_relu_Relu_output_0",
+          "original_nodes": [
+            "25"
+          ],
+          "outputs": [
+            1338
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "6",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 115,
+          "inputs": [
+            1314,
+            1486,
+            1489
+          ],
+          "macc": 36006,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch1_conv_Conv_output_0",
+          "original_nodes": [
+            "20"
+          ],
+          "outputs": [
+            1340
+          ],
+          "scratchs": [
+            1673
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 116,
+          "inputs": [
+            1340
+          ],
+          "macc": 1500,
+          "mapping": "NODE_SW",
+          "name": "_inception2_branch1_relu_Relu_output_0",
+          "original_nodes": [
+            "21"
+          ],
+          "outputs": [
+            1342
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "axis": "CH",
+            "c_axis": "CH",
+            "orig_axis": "1"
+          },
+          "description": "Concat",
+          "id": 117,
+          "inputs": [
+            1342,
+            1338,
+            1330,
+            1322
+          ],
+          "macc": 0,
+          "mapping": "NODE_SW",
+          "name": "_inception2_Concat_output_0",
+          "original_nodes": [
+            "34"
+          ],
+          "outputs": [
+            1344
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_concat"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "32",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(2, 2)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 118,
+          "inputs": [
+            1344,
+            1492,
+            1495
+          ],
+          "macc": 673952,
+          "mapping": "NODE_SW",
+          "name": "_down2_down_conv_Conv_output_0",
+          "original_nodes": [
+            "35"
+          ],
+          "outputs": [
+            1346
+          ],
+          "scratchs": [
+            1680
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 119,
+          "inputs": [
+            1346
+          ],
+          "macc": 2080,
+          "mapping": "NODE_SW",
+          "name": "_down2_down_relu_Relu_output_0",
+          "original_nodes": [
+            "36"
+          ],
+          "outputs": [
+            1348
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 120,
+          "inputs": [
+            1348,
+            1498,
+            1501
+          ],
+          "macc": 16648,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch_proj_branch_proj_0_conv_Conv_output_0",
+          "original_nodes": [
+            "47"
+          ],
+          "outputs": [
+            1350
+          ],
+          "scratchs": [
+            1687
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 121,
+          "inputs": [
+            1350
+          ],
+          "macc": 520,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch_proj_branch_proj_0_relu_Relu_output_0",
+          "original_nodes": [
+            "48"
+          ],
+          "outputs": [
+            1352
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 122,
+          "inputs": [
+            1352,
+            1504,
+            1507
+          ],
+          "macc": 37448,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch_proj_branch_proj_1_conv_Conv_output_0",
+          "original_nodes": [
+            "49"
+          ],
+          "outputs": [
+            1354
+          ],
+          "scratchs": [
+            1694
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 123,
+          "inputs": [
+            1354
+          ],
+          "macc": 520,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch_proj_branch_proj_1_relu_Relu_output_0",
+          "original_nodes": [
+            "50"
+          ],
+          "outputs": [
+            1356
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 124,
+          "inputs": [
+            1348,
+            1510,
+            1513
+          ],
+          "macc": 16648,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch5_branch5_0_conv_Conv_output_0",
+          "original_nodes": [
+            "43"
+          ],
+          "outputs": [
+            1358
+          ],
+          "scratchs": [
+            1701
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 125,
+          "inputs": [
+            1358
+          ],
+          "macc": 520,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch5_branch5_0_relu_Relu_output_0",
+          "original_nodes": [
+            "44"
+          ],
+          "outputs": [
+            1360
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(5, 5)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "16",
+            "orig_num_filters": "None",
+            "orig_pad": "(2, 2, 2, 2)",
+            "pad": "{H: (2, 2), W: (2, 2)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 126,
+          "inputs": [
+            1360,
+            1516,
+            1519
+          ],
+          "macc": 208016,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch5_branch5_1_conv_Conv_output_0",
+          "original_nodes": [
+            "45"
+          ],
+          "outputs": [
+            1362
+          ],
+          "scratchs": [
+            1708
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 127,
+          "inputs": [
+            1362
+          ],
+          "macc": 1040,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch5_branch5_1_relu_Relu_output_0",
+          "original_nodes": [
+            "46"
+          ],
+          "outputs": [
+            1364
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "16",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 128,
+          "inputs": [
+            1348,
+            1522,
+            1525
+          ],
+          "macc": 33296,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch3_branch3_0_conv_Conv_output_0",
+          "original_nodes": [
+            "39"
+          ],
+          "outputs": [
+            1366
+          ],
+          "scratchs": [
+            1715
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 129,
+          "inputs": [
+            1366
+          ],
+          "macc": 1040,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch3_branch3_0_relu_Relu_output_0",
+          "original_nodes": [
+            "40"
+          ],
+          "outputs": [
+            1368
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "16",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 1, 1, 1)",
+            "pad": "{H: (1, 1), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 130,
+          "inputs": [
+            1368,
+            1528,
+            1531
+          ],
+          "macc": 149776,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch3_branch3_1_conv_Conv_output_0",
+          "original_nodes": [
+            "41"
+          ],
+          "outputs": [
+            1370
+          ],
+          "scratchs": [
+            1722
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 131,
+          "inputs": [
+            1370
+          ],
+          "macc": 1040,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch3_branch3_1_relu_Relu_output_0",
+          "original_nodes": [
+            "42"
+          ],
+          "outputs": [
+            1372
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "8",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 0, 0, 0)",
+            "pad": "{H: (0, 0), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 132,
+          "inputs": [
+            1348,
+            1534,
+            1537
+          ],
+          "macc": 16648,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch1_conv_Conv_output_0",
+          "original_nodes": [
+            "37"
+          ],
+          "outputs": [
+            1374
+          ],
+          "scratchs": [
+            1729
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 133,
+          "inputs": [
+            1374
+          ],
+          "macc": 520,
+          "mapping": "NODE_SW",
+          "name": "_inception3_branch1_relu_Relu_output_0",
+          "original_nodes": [
+            "38"
+          ],
+          "outputs": [
+            1376
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "axis": "CH",
+            "c_axis": "CH",
+            "orig_axis": "1"
+          },
+          "description": "Concat",
+          "id": 134,
+          "inputs": [
+            1376,
+            1372,
+            1364,
+            1356
+          ],
+          "macc": 0,
+          "mapping": "NODE_SW",
+          "name": "_inception3_Concat_output_0",
+          "original_nodes": [
+            "51"
+          ],
+          "outputs": [
+            1378
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_concat"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(5, 5)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "64",
+            "orig_num_filters": "None",
+            "orig_pad": "(2, 2, 2, 2)",
+            "pad": "{H: (2, 2), W: (2, 2)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 135,
+          "inputs": [
+            1378,
+            1540,
+            1543
+          ],
+          "macc": 4992064,
+          "mapping": "NODE_SW",
+          "name": "_deep_conv_conv_Conv_output_0",
+          "original_nodes": [
+            "52"
+          ],
+          "outputs": [
+            1380
+          ],
+          "scratchs": [
+            1736
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 136,
+          "inputs": [
+            1380
+          ],
+          "macc": 4160,
+          "mapping": "NODE_SW",
+          "name": "_deep_conv_relu_Relu_output_0",
+          "original_nodes": [
+            "53"
+          ],
+          "outputs": [
+            1382
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(1, 3)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "64",
+            "orig_num_filters": "None",
+            "orig_pad": "(0, 1, 0, 1)",
+            "pad": "{H: (0, 0), W: (1, 1)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 137,
+          "inputs": [
+            1382,
+            1546,
+            1549
+          ],
+          "macc": 798784,
+          "mapping": "NODE_SW",
+          "name": "_cepstral_refine_conv_Conv_output_0",
+          "original_nodes": [
+            "54"
+          ],
+          "outputs": [
+            1384
+          ],
+          "scratchs": [
+            1743
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 138,
+          "inputs": [
+            1384
+          ],
+          "macc": 4160,
+          "mapping": "NODE_SW",
+          "name": "_cepstral_refine_relu_Relu_output_0",
+          "original_nodes": [
+            "55"
+          ],
+          "outputs": [
+            1386
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "dilation": "{H: 1, W: 1}",
+            "filter_size": "(3, 1)",
+            "groups": "1",
+            "is_depthwise": "False",
+            "num_filters": "64",
+            "orig_num_filters": "None",
+            "orig_pad": "(1, 0, 1, 0)",
+            "pad": "{H: (1, 1), W: (0, 0)}",
+            "pad_strategy": "NOTSET",
+            "pad_value": "0",
+            "stride": "(1, 1)",
+            "use_bias": "True",
+            "weights_prefetch": "True"
+          },
+          "description": "Conv2D",
+          "id": 139,
+          "inputs": [
+            1386,
+            1552,
+            1555
+          ],
+          "macc": 798784,
+          "mapping": "NODE_SW",
+          "name": "_temporal_refine_conv_Conv_output_0",
+          "original_nodes": [
+            "56"
+          ],
+          "outputs": [
+            1388
+          ],
+          "scratchs": [
+            1750
+          ],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_conv2d_if32of32wf32"
+          ]
+        },
+        {
+          "attributes": {
+            "nonlinearity": "relu"
+          },
+          "description": "Nonlinearity",
+          "id": 140,
+          "inputs": [
+            1388
+          ],
+          "macc": 4160,
+          "mapping": "NODE_SW",
+          "name": "_temporal_refine_relu_Relu_output_0",
+          "original_nodes": [
+            "57"
+          ],
+          "outputs": [
+            1390
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_relu"
+          ]
+        },
+        {
+          "attributes": {
+            "axes": "[H, W]",
+            "keepdims": "True",
+            "noop_with_empty_axes": "0",
+            "operation": "sum",
+            "orig_axes": "(2, 3)"
+          },
+          "description": "Reduce",
+          "id": 141,
+          "inputs": [
+            1390
+          ],
+          "macc": 4160,
+          "mapping": "NODE_SW",
+          "name": "_ReduceMean_output_0",
+          "original_nodes": [
+            "58"
+          ],
+          "outputs": [
+            1392
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_reduce"
+          ]
+        },
+        {
+          "attributes": {
+            "num_units": "3",
+            "use_bias": "True"
+          },
+          "description": "Dense",
+          "id": 142,
+          "inputs": [
+            1392,
+            1558,
+            1561
+          ],
+          "macc": 195,
+          "mapping": "NODE_SW",
+          "name": "logits",
+          "original_nodes": [
+            "59"
+          ],
+          "outputs": [
+            1394
+          ],
+          "scratchs": [],
+          "subgraph_nodes": [],
+          "sw_functions": [
+            "forward_dense"
+          ]
+        }
+      ],
+      "original_inputs": [
+        {
+          "c_shape_map": [],
+          "data_format": {
+            "quantizer": "NONE",
+            "scale": [],
+            "size": 32,
+            "type": "FLOAT",
+            "zero": []
+          },
+          "name": "input",
+          "shape": [
+            1,
+            1,
+            98,
+            39
+          ],
+          "shape_map": [
+            "BATCH",
+            "CH",
+            "H",
+            "W"
+          ]
+        }
+      ],
+      "original_outputs": [
+        {
+          "c_shape_map": [],
+          "data_format": {
+            "quantizer": "NONE",
+            "scale": [],
+            "size": 32,
+            "type": "FLOAT",
+            "zero": []
+          },
+          "name": "logits",
+          "shape": [
+            1,
+            3
+          ],
+          "shape_map": [
+            "BATCH",
+            "CH"
+          ]
+        }
+      ],
+      "outputs": [
+        1394
+      ]
+    }
+  ],
+  "json_schema_version": "2.0",
+  "memory_footprint": {
+    "activations": 236640,
+    "io": [
+      0,
+      0
+    ],
+    "kernel_flash": 32816,
+    "kernel_ram": 18720,
+    "series": "stm32h7",
+    "toolchain": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+    "toolchain_flash": 0,
+    "toolchain_ram": 0,
+    "weights": 524204
+  },
+  "memory_pools": [
+    {
+      "address": "NULL",
+      "alignment": 4,
+      "attributes": {
+        "latency": "HIGH",
+        "score": 768,
+        "throughput": "LOW"
+      },
+      "buffers": [
+        1276,
+        1278,
+        1280,
+        1282,
+        1284,
+        1286,
+        1288,
+        1290,
+        1292,
+        1294,
+        1296,
+        1298,
+        1300,
+        1302,
+        1304,
+        1306,
+        1308,
+        1310,
+        1312,
+        1314,
+        1316,
+        1318,
+        1320,
+        1322,
+        1324,
+        1326,
+        1328,
+        1330,
+        1332,
+        1334,
+        1336,
+        1338,
+        1340,
+        1342,
+        1344,
+        1346,
+        1348,
+        1350,
+        1352,
+        1354,
+        1356,
+        1358,
+        1360,
+        1362,
+        1364,
+        1366,
+        1368,
+        1370,
+        1372,
+        1374,
+        1376,
+        1378,
+        1380,
+        1382,
+        1384,
+        1386,
+        1388,
+        1390,
+        1392,
+        1394,
+        1568,
+        1575,
+        1582,
+        1589,
+        1596,
+        1603,
+        1610,
+        1617,
+        1624,
+        1631,
+        1638,
+        1645,
+        1652,
+        1659,
+        1666,
+        1673,
+        1680,
+        1687,
+        1694,
+        1701,
+        1708,
+        1715,
+        1722,
+        1729,
+        1736,
+        1743,
+        1750
+      ],
+      "id": 0,
+      "name": "heap_overlay_pool",
+      "offset_start": 0,
+      "persistent": false,
+      "rights": "ACC_WRITE",
+      "size_bytes": -1,
+      "subpools": [],
+      "used_size_bytes": 236640,
+      "user_allocated": false,
+      "virtual": false
+    },
+    {
+      "address": "s_ser_weights_array_u64",
+      "alignment": 0,
+      "attributes": {
+        "latency": "UNDEF",
+        "score": 0,
+        "throughput": "UNDEF"
+      },
+      "buffers": [
+        1396,
+        1399,
+        1402,
+        1405,
+        1408,
+        1411,
+        1414,
+        1417,
+        1420,
+        1423,
+        1426,
+        1429,
+        1432,
+        1435,
+        1438,
+        1441,
+        1444,
+        1447,
+        1450,
+        1453,
+        1456,
+        1459,
+        1462,
+        1465,
+        1468,
+        1471,
+        1474,
+        1477,
+        1480,
+        1483,
+        1486,
+        1489,
+        1492,
+        1495,
+        1498,
+        1501,
+        1504,
+        1507,
+        1510,
+        1513,
+        1516,
+        1519,
+        1522,
+        1525,
+        1528,
+        1531,
+        1534,
+        1537,
+        1540,
+        1543,
+        1546,
+        1549,
+        1552,
+        1555,
+        1558,
+        1561
+      ],
+      "id": 1,
+      "name": "weights_array",
+      "offset_start": 0,
+      "persistent": true,
+      "rights": "ACC_READ",
+      "size_bytes": -1,
+      "subpools": [],
+      "used_size_bytes": 524204,
+      "user_allocated": false,
+      "virtual": false
+    }
+  ]
+}
